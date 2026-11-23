@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-22T13:07:27+00:00",
- "date": "2026-11-22",
+ "generated_at": "2026-11-23T15:43:31+00:00",
+ "date": "2026-11-23",
  "topic_thresholds": {
   "broad": 2,
   "strict": 6
@@ -16,14 +16,14 @@
   "未列入"
  ],
  "counts": {
-  "open": 174,
-  "new_today": 0,
-  "closed_kept": 720,
-  "hci_broad": 27,
+  "open": 141,
+  "new_today": 9,
+  "closed_kept": 752,
+  "hci_broad": 15,
   "expired": 4,
   "postdoc_suspect": 9,
   "fit_strong": 4,
-  "fit_good": 3
+  "fit_good": 2
  },
  "sources": [
   {
@@ -33,7 +33,7 @@
    "country_zh": "荷蘭",
    "homepage": "https://www.academictransfer.com/en/jobs?q=human-computer+interaction",
    "status": "ok",
-   "count": 35,
+   "count": 34,
    "url_used": "14 個搜尋網址",
    "error": ""
   },
@@ -43,8 +43,8 @@
    "country": "EU",
    "country_zh": "跨國／歐洲",
    "homepage": "https://euraxess.ec.europa.eu/jobs/search?keywords=human-computer%20interaction",
-   "status": "ok",
-   "count": 3,
+   "status": "empty",
+   "count": 0,
    "url_used": "10 個搜尋網址",
    "error": ""
   },
@@ -55,7 +55,7 @@
    "country_zh": "荷蘭",
    "homepage": "https://www.academictransfer.com/en/jobs/",
    "status": "ok",
-   "count": 2,
+   "count": 4,
    "url_used": "https://www.academictransfer.com/en/jobs/?category=phd&sort=date",
    "error": ""
   },
@@ -67,7 +67,7 @@
    "homepage": "https://euraxess.ec.europa.eu/jobs/search",
    "status": "empty",
    "count": 0,
-   "url_used": "https://euraxess.ec.europa.eu/jobs/search?sort%5Bname%5D=created&sort%5Bdirection%5D=DESC",
+   "url_used": "https://euraxess.ec.europa.eu/jobs/search?sort%5Bname%5D=created&sort%5Bdirection%5D=DESC&f%5B0%5D=job_research_profile%3A447",
    "error": ""
   },
   {
@@ -88,7 +88,7 @@
    "country_zh": "英國",
    "homepage": "https://www.timeshighereducation.com/unijobs/listings/computer-science/",
    "status": "ok",
-   "count": 2,
+   "count": 3,
    "url_used": "7 個搜尋網址",
    "error": ""
   },
@@ -98,10 +98,10 @@
    "country": "UK",
    "country_zh": "英國",
    "homepage": "https://www.jobs.ac.uk/search/?keywords=PhD",
-   "status": "ok",
-   "count": 3,
-   "url_used": "https://www.jobs.ac.uk/search/?keywords=PhD&sortOrder=1",
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "url_used": "",
+   "error": "https://www.jobs.ac.uk/search/?keywords=PhD&sortOrder=1 -> HTTP 500; https://www.jobs.ac.uk/search/?keywords=PhD -> HTTP 500"
   },
   {
    "id": "tudelft",
@@ -110,8 +110,8 @@
    "country_zh": "荷蘭",
    "homepage": "https://careers.tudelft.nl/search/?q=PhD",
    "status": "ok",
-   "count": 23,
-   "url_used": "3 個搜尋網址",
+   "count": 24,
+   "url_used": "4 個搜尋網址",
    "error": ""
   },
   {
@@ -120,10 +120,10 @@
    "country": "UK",
    "country_zh": "英國",
    "homepage": "https://www.jobs.ac.uk/search/?keywords=human-computer+interaction",
-   "status": "ok",
-   "count": 32,
-   "url_used": "10 個搜尋網址",
-   "error": ""
+   "status": "error",
+   "count": 0,
+   "url_used": "",
+   "error": "https://www.jobs.ac.uk/search/?keywords=human-computer+interaction&sortOrder=1 -> HTTP 500; https://www.jobs.ac.uk/search/?keywords=interaction+design&sortOrder=1 -> HTTP 500; https://www.jobs.ac.uk/search/?keywords=user+experience&sortOrder=1 -> HTTP 500; https://www.jobs.ac.uk/search/?keywords=eye+tracking&sortOrder=1 -> HTTP 500; https://www.jobs.ac.uk/search/?keywords=virtual+reality&sortOrder"
   },
   {
    "id": "ethz",
@@ -154,7 +154,7 @@
    "country_zh": "瑞典",
    "homepage": "https://uu.varbi.com/en/",
    "status": "ok",
-   "count": 16,
+   "count": 18,
    "url_used": "https://uu.varbi.com/en/",
    "error": ""
   },
@@ -209,7 +209,7 @@
    "country_zh": "瑞典",
    "homepage": "https://miun.varbi.com/en/",
    "status": "ok",
-   "count": 2,
+   "count": 1,
    "url_used": "https://miun.varbi.com/en/",
    "error": ""
   },
@@ -331,7 +331,7 @@
   }
  ],
  "recheck": {
-  "at": "2026-11-16",
+  "at": "2026-11-23",
   "sources": [
    {
     "id": "liu",
@@ -371,13 +371,629 @@
    {
     "id": "ethz_extra",
     "name": "ETH Zürich（第二頁以後）",
-    "status": "empty",
-    "count": 0,
-    "detail": ""
+    "status": "ok",
+    "count": 1,
+    "detail": "Doctoral Position in Social Networks in Education 100%, Zuri"
    }
   ]
  },
  "jobs": [
+  {
+   "id": "a86fe539c4b8e2e8",
+   "source": "academictransfer",
+   "source_name": "AcademicTransfer（荷蘭各大學，含 TU Delft）",
+   "university": "University Medical Center Utrecht (UMC Utrecht)",
+   "country": "NL",
+   "title": "PhD position on MRI based body electrical conductivity imaging",
+   "url": "https://www.academictransfer.com/en/jobs/365794/phd-position-on-mri-based-body-electrical-conductivity-imaging/",
+   "city": "Utrecht",
+   "location": "Utrecht, NL",
+   "department": "",
+   "posted": "2026-11-23",
+   "deadline": "2027-01-10",
+   "summary": "Magnetic Resonance Imaging (MRI) is central in the journey of oncological patients, from diagnosis to guidance of radiotherapy. Nevertheless, clinical MRIs can only image late-stage macroscopic changes like tumor volume. Early-stage changes due to cancer and radiotherapy are visible at the metabolic level. These changes lead to altered electrolyte concentrations, following cell-membrane pump failu",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [
+    "Python",
+    "MATLAB"
+   ],
+   "page_penalties": [
+    "藥學腫瘤"
+   ],
+   "page_fit": {
+    "methods": [
+     "訪談",
+     "程式與統計"
+    ]
+   },
+   "page_funding": {
+    "pay": "Salary indication €3217"
+   },
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "job",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "TEMPORARY",
+   "enrich_attempts": 1,
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "status": "open",
+   "penalties": [
+    "藥學腫瘤"
+   ],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [
+    "醫療",
+    "影像視覺"
+   ],
+   "tools": [
+    "Python",
+    "MATLAB"
+   ],
+   "funding": {
+    "pay": "Salary indication €3217"
+   },
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "荷蘭",
+   "kind": "job",
+   "rank_band": "",
+   "rank_order": 99
+  },
+  {
+   "id": "a01110af7bb0b55c",
+   "source": "academictransfer",
+   "source_name": "AcademicTransfer（荷蘭各大學，含 TU Delft）",
+   "university": "Delft University of Technology (TU Delft)",
+   "country": "NL",
+   "title": "PhD Positions Wireless Comms, Computer Networks, Satellite Systems and Cybersecurity",
+   "url": "https://www.academictransfer.com/en/jobs/365796/phd-positions-wireless-comms-computer-networks-satellite-systems-and-cybersecurity/",
+   "city": "Delft",
+   "location": "Delft, NL",
+   "department": "",
+   "posted": "2026-11-23",
+   "deadline": "2026-12-31",
+   "summary": "What happens when the Internet fails? Job description What happens when the Internet fails? What happens when a submarine cable is cut? When satellites lose contact with one another? Or when a cyberattack disrupts the networks we depend on every day? The Internet is remarkably resilient, but it is far from invulnerable. As our dependence on digital infrastructure grows, so does the need to underst",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [],
+   "page_penalties": [],
+   "page_fit": {
+    "core": [
+     "普適運算"
+    ]
+   },
+   "page_funding": {
+    "pay": "Salary indication €3204"
+   },
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "job",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "TEMPORARY",
+   "enrich_attempts": 1,
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "status": "open",
+   "penalties": [],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [
+    "資安隱私"
+   ],
+   "tools": [],
+   "funding": {
+    "pay": "Salary indication €3204"
+   },
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 3,
+   "fit_why": [
+    "普適運算"
+   ],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "stretch",
+   "country_zh": "荷蘭",
+   "kind": "job",
+   "rank_band": "11-50",
+   "rank_order": 1
+  },
+  {
+   "id": "de5eb6faf72107d6",
+   "source": "academictransfer",
+   "source_name": "AcademicTransfer（荷蘭各大學，含 TU Delft）",
+   "university": "Delft University of Technology (TU Delft)",
+   "country": "NL",
+   "title": "PhD Position Efficient Transmitter PA's (FNS)",
+   "url": "https://www.academictransfer.com/en/jobs/365805/phd-position-efficient-transmitter-pas-fns/",
+   "city": "Delft",
+   "location": "Delft, NL",
+   "department": "",
+   "posted": "2026-11-23",
+   "deadline": "2026-12-04",
+   "summary": "PhD position Enabling highly efficient and scalable transmitter arrays through built-in self-test (BIST), self-calibration, intelligent linearization techniques. Job description The Ph.D. project will focus on the development of novel IC architectures and algorithms enabling integrated self-test and self-calibration techniques for mm-wave and sub-mm-wave transmitters. The research will investigate",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [
+    "Python",
+    "MATLAB",
+    "C++/C#"
+   ],
+   "page_penalties": [],
+   "page_fit": {
+    "methods": [
+     "程式與統計"
+    ]
+   },
+   "page_funding": {
+    "pay": "Salary indication €3204"
+   },
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "job",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "TEMPORARY",
+   "enrich_attempts": 1,
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "status": "open",
+   "penalties": [],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [
+    "建築城市"
+   ],
+   "tools": [
+    "Python",
+    "MATLAB",
+    "C++/C#"
+   ],
+   "funding": {
+    "pay": "Salary indication €3204"
+   },
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 1,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "荷蘭",
+   "kind": "job",
+   "rank_band": "11-50",
+   "rank_order": 1
+  },
+  {
+   "id": "eb7e84503f40f80e",
+   "source": "academictransfer_hci",
+   "source_name": "AcademicTransfer（HCI 關鍵字搜尋）",
+   "university": "Leiden University Medical Center (LUMC)",
+   "country": "NL",
+   "title": "PhD Candidate in Molecular Virology and Virus–Organelle Interactions",
+   "url": "https://www.academictransfer.com/en/jobs/365793/phd-candidate-in-molecular-virology-and-virusorganelle-interactions/",
+   "city": "Leiden",
+   "location": "Leiden, NL",
+   "department": "",
+   "posted": "2026-11-23",
+   "deadline": "2026-12-16",
+   "summary": "Within the international Marie Skłodowska-Curie Actions (MSCA) Doctoral Network VirION, you will investigate the interplay between peroxisomes and viral replication organelles (VROs). Your research will focus on understanding how viruses recruit peroxisomes to their replication organelles and how these interactions influence peroxisomal function and viral replication. Ultimately, your findings wil",
+   "title_guessed": false,
+   "found_via": "human-robot interaction",
+   "topic_boost": 3,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [
+    "工作坊"
+   ],
+   "page_penalties": [
+    "基因體學",
+    "藥學腫瘤"
+   ],
+   "page_fit": {
+    "mismatch": [
+     "需要實驗室生醫"
+    ]
+   },
+   "page_funding": {
+    "pay": "Salary indication €3217"
+   },
+   "page_languages": [],
+   "page_supervisor": "Dr. Sebenzile Myeni",
+   "page_kind": "job",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "query_ok": false,
+   "employment": "TEMPORARY",
+   "enrich_attempts": 1,
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "status": "open",
+   "penalties": [
+    "基因體學",
+    "藥學腫瘤"
+   ],
+   "topic_score": 0,
+   "topics": [
+    "HCI 關鍵字搜尋（弱）"
+   ],
+   "fields": [
+    "生命科學"
+   ],
+   "tools": [
+    "工作坊"
+   ],
+   "funding": {
+    "pay": "Salary indication €3217"
+   },
+   "languages": [],
+   "supervisor": "Dr. Sebenzile Myeni",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [
+    "需要實驗室生醫"
+   ],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "荷蘭",
+   "kind": "job",
+   "rank_band": "101-200",
+   "rank_order": 3
+  },
+  {
+   "id": "1529d4332bfaec49",
+   "source": "the_unijobs",
+   "source_name": "THE Unijobs（英國為主）",
+   "university": "AALTO UNIVERSITY",
+   "country": "FI",
+   "title": "Doctoral Researcher, Textile Chemistry",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/417911/doctoral-researcher-textile-chemistry/?LinkSource=PremiumListing",
+   "city": "",
+   "location": "FI",
+   "department": "",
+   "posted": "2026-11-23",
+   "deadline": "2026-12-15",
+   "summary": "Aalto University is where science and art meet technology and business. We shape a sustainable future by making research breakthroughs in and across our disciplines, sparking the game changers of tomorrow and creating novel solutions to major global challenges. Our community is made up of 16 000 students and 5 200 employees, including nearly 450 professors. Our campus is in Espoo, Greater Helsinki",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 3,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [
+    "實驗室實驗"
+   ],
+   "page_penalties": [
+    "化學分析"
+   ],
+   "page_fit": {
+    "methods": [
+     "訪談",
+     "實驗設計"
+    ]
+   },
+   "page_funding": {
+    "pay": "Salary 3140 €"
+   },
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "[\"TEMPORARY\",\"FULL_TIME\"]",
+   "enrich_attempts": 1,
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "status": "open",
+   "penalties": [
+    "化學分析"
+   ],
+   "topic_score": 0,
+   "topics": [
+    "HCI 關鍵字搜尋（弱）"
+   ],
+   "fields": [
+    "材料化學",
+    "氣候環境",
+    "經濟商管"
+   ],
+   "tools": [
+    "實驗室實驗"
+   ],
+   "funding": {
+    "pay": "Salary 3140 €"
+   },
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "芬蘭",
+   "kind": "job",
+   "rank_band": "101-200",
+   "rank_order": 3
+  },
+  {
+   "id": "aa89a82e59c6e55e",
+   "source": "uu",
+   "source_name": "Uppsala universitet",
+   "university": "",
+   "country": "SE",
+   "title": "PhD student in nuclear safeguards for advanced reactors in maritime applications",
+   "url": "https://uu.varbi.com/en/what:job/jobID:993654/",
+   "city": "Uppsala",
+   "location": "",
+   "department": "",
+   "posted": "",
+   "deadline": "2027-01-07",
+   "summary": "The Division of Applied Nuclear Physics at Uppsala University conducts research in several areas of nuclear science and technology, including reactor physics, nuclear fuel, nuclear data, radiation det",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 2,
+   "page_topics": [
+    "無障礙"
+   ],
+   "page_tools": [],
+   "page_penalties": [],
+   "page_fit": {},
+   "page_funding": {},
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "enrich_attempts": 1,
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "status": "open",
+   "penalties": [],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [
+    "能源"
+   ],
+   "tools": [],
+   "funding": {},
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "瑞典",
+   "kind": "job",
+   "rank_band": "101-200",
+   "rank_order": 3
+  },
+  {
+   "id": "0f3e51e24165aae0",
+   "source": "uu",
+   "source_name": "Uppsala universitet",
+   "university": "",
+   "country": "SE",
+   "title": "PhD student in Tumour Immunology",
+   "url": "https://uu.varbi.com/en/what:job/jobID:993807/",
+   "city": "Uppsala",
+   "location": "",
+   "department": "",
+   "posted": "",
+   "deadline": "2026-12-15",
+   "summary": "The Department of Immunology, Genetics and Pathology at Uppsala University has a broad research profile with strong research groups focused on cancer, autoimmune and genetic diseases. A fundamental id",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 2,
+   "page_topics": [
+    "無障礙"
+   ],
+   "page_tools": [
+    "Python"
+   ],
+   "page_penalties": [
+    "基因體學",
+    "藥學腫瘤"
+   ],
+   "page_fit": {
+    "methods": [
+     "程式與統計"
+    ],
+    "mismatch": [
+     "需要實驗室生醫"
+    ]
+   },
+   "page_funding": {},
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "enrich_attempts": 1,
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "status": "open",
+   "penalties": [
+    "基因體學",
+    "藥學腫瘤"
+   ],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [
+    "生命科學"
+   ],
+   "tools": [
+    "Python"
+   ],
+   "funding": {},
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [
+    "需要實驗室生醫"
+   ],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "瑞典",
+   "kind": "job",
+   "rank_band": "101-200",
+   "rank_order": 3
+  },
+  {
+   "id": "53182a7927f35879",
+   "source": "tudelft",
+   "source_name": "TU Delft（官方職缺網）",
+   "university": "",
+   "country": "NL",
+   "title": "PhD Positions Wireless Comms, Computer Networks, Satellite Systems and Cybersecurity",
+   "url": "https://careers.tudelft.nl/job/Delft-PhD-Positions-Wireless-Comms%2C-Computer-Networks%2C-Satellite-Systems-and-Cybersecurity-2628-CD/1378213757/",
+   "city": "Delft",
+   "location": "",
+   "department": "",
+   "posted": "",
+   "deadline": "",
+   "summary": "Delft PhD Positions Wireless Comms, Computer Networks, Satellite Systems and Cybersecurity, 2628 CD",
+   "title_guessed": false,
+   "found_via": "PhD",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [],
+   "page_penalties": [],
+   "page_fit": {
+    "core": [
+     "普適運算"
+    ]
+   },
+   "page_funding": {},
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "job",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "query_ok": true,
+   "enrich_attempts": 1,
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "status": "open",
+   "penalties": [],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [
+    "資安隱私"
+   ],
+   "tools": [],
+   "funding": {},
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 3,
+   "fit_why": [
+    "普適運算"
+   ],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "stretch",
+   "country_zh": "荷蘭",
+   "kind": "job",
+   "rank_band": "11-50",
+   "rank_order": 1
+  },
+  {
+   "id": "51d1489c708214e9",
+   "source": "tudelft",
+   "source_name": "TU Delft（官方職缺網）",
+   "university": "",
+   "country": "NL",
+   "title": "PhD Position Efficient Transmitter PA's (FNS)",
+   "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Efficient-Transmitter-PA&apos;s-%28FNS%29-2628-CD/1378244757/",
+   "city": "Delft",
+   "location": "",
+   "department": "",
+   "posted": "",
+   "deadline": "",
+   "summary": "Delft PhD Position Efficient Transmitter PA's (FNS), 2628 CD",
+   "title_guessed": false,
+   "found_via": "PhD",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [
+    "Python",
+    "MATLAB",
+    "C++/C#"
+   ],
+   "page_penalties": [],
+   "page_fit": {
+    "methods": [
+     "程式與統計"
+    ]
+   },
+   "page_funding": {
+    "pay": "€3204"
+   },
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "job",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "query_ok": true,
+   "enrich_attempts": 1,
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "status": "open",
+   "penalties": [],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [],
+   "tools": [
+    "MATLAB",
+    "C++/C#"
+   ],
+   "funding": {
+    "pay": "€3204"
+   },
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "荷蘭",
+   "kind": "job",
+   "rank_band": "11-50",
+   "rank_order": 1
+  },
   {
    "id": "7c8e2dc0cc1d707b",
    "source": "euraxess",
@@ -543,7 +1159,7 @@
    },
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "量子元件"
    ],
@@ -733,7 +1349,7 @@
    },
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "材料合成"
    ],
@@ -1148,7 +1764,7 @@
    "country_zh": "跨國／歐洲",
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 3,
    "topics": [
@@ -1204,7 +1820,7 @@
    },
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "基因體學"
    ],
@@ -1281,7 +1897,7 @@
    },
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 2,
    "topics": [
@@ -1349,7 +1965,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "量子元件",
     "藥學腫瘤"
@@ -1408,7 +2024,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "農業生態",
     "化學分析"
@@ -1545,7 +2161,7 @@
    "country_zh": "荷蘭",
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 0,
    "topics": [],
@@ -1785,24 +2401,16 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 4,
    "page_topics": [
     "穿戴式",
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
-   "page_funding": {},
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
    "score_version": 17,
-   "enrich_attempts": 3,
    "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 2,
@@ -1847,13 +2455,16 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
+   "score_version": 17,
    "page_tools": [
     "3D 列印"
    ],
+   "country_zh": "瑞典",
    "page_penalties": [
     "材料合成"
    ],
@@ -1862,16 +2473,8 @@
      "需要實驗室生醫"
     ]
    },
-   "page_funding": {},
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "材料合成"
@@ -1918,25 +2521,18 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
+   "score_version": 17,
+   "country_zh": "瑞典",
    "page_funding": {
     "pay": "2229366, sek"
    },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -1975,25 +2571,18 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
+   "score_version": 17,
+   "country_zh": "瑞典",
    "page_funding": {
     "pay": "2229366, sek"
    },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -2032,25 +2621,18 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
+   "score_version": 17,
+   "country_zh": "瑞典",
    "page_funding": {
     "pay": "2229366, sek"
    },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -2089,27 +2671,21 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
+   "score_version": 17,
+   "country_zh": "瑞典",
    "page_funding": {
     "pay": "2229366, sek"
    },
    "page_languages": [
     "瑞典文（加分）"
    ],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -2150,25 +2726,18 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
+   "score_version": 17,
+   "country_zh": "瑞典",
    "page_funding": {
     "pay": "2229366, sek"
    },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -2207,25 +2776,18 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
+   "score_version": 17,
+   "country_zh": "瑞典",
    "page_funding": {
     "pay": "2229366, sek"
    },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -2264,25 +2826,18 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
+   "score_version": 17,
+   "country_zh": "瑞典",
    "page_funding": {
     "pay": "2229366, sek"
    },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -2324,13 +2879,13 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
+   "score_version": 17,
+   "country_zh": "瑞典",
    "page_funding": {
     "pay": "2229366, sek"
    },
@@ -2338,14 +2893,8 @@
     "法文（必要）",
     "義大利文（必要）"
    ],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -2393,25 +2942,18 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
+   "score_version": 17,
+   "country_zh": "瑞典",
    "page_funding": {
     "pay": "2229366, sek"
    },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -2452,25 +2994,18 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
+   "score_version": 17,
+   "country_zh": "瑞典",
    "page_funding": {
     "pay": "2229366, sek"
    },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -2511,15 +3046,20 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 4,
    "page_topics": [
     "無障礙",
     "腦電"
    ],
+   "score_version": 17,
    "page_tools": [
     "混合方法"
    ],
-   "page_penalties": [],
+   "country_zh": "瑞典",
+   "page_funding": {
+    "pay": "2229366, sek"
+   },
    "page_fit": {
     "methods": [
      "混合方法"
@@ -2528,18 +3068,8 @@
      "需要神經生理量測"
     ]
    },
-   "page_funding": {
-    "pay": "2229366, sek"
-   },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 2,
@@ -2586,30 +3116,24 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 4,
    "page_topics": [
     "眼動追蹤",
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
+   "score_version": 17,
+   "country_zh": "瑞典",
+   "page_funding": {
+    "pay": "2229366, sek"
+   },
    "page_fit": {
     "mismatch": [
      "需要眼動實驗"
     ]
    },
-   "page_funding": {
-    "pay": "2229366, sek"
-   },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 2,
@@ -2654,27 +3178,21 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
+   "score_version": 17,
+   "country_zh": "瑞典",
    "page_funding": {
     "pay": "2229366, sek"
    },
    "page_languages": [
     "瑞典文（必要）"
    ],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -2717,25 +3235,18 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
+   "score_version": 17,
+   "country_zh": "瑞典",
    "page_funding": {
     "pay": "2229366, sek"
    },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -2774,25 +3285,18 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
+   "score_version": 17,
+   "country_zh": "瑞典",
    "page_funding": {
     "pay": "2229366, sek"
    },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -2833,29 +3337,23 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
+   "score_version": 17,
+   "country_zh": "瑞典",
+   "page_funding": {
+    "pay": "2229366, sek"
+   },
    "page_fit": {
     "near": [
      "學習科技"
     ]
    },
-   "page_funding": {
-    "pay": "2229366, sek"
-   },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -2898,30 +3396,24 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
-   "page_score": 0,
-   "page_topics": [],
+   "enrich_attempts": 3,
+   "score_version": 17,
    "page_tools": [
     "Python"
    ],
-   "page_penalties": [],
+   "country_zh": "瑞士",
+   "page_funding": {
+    "fee": "funded"
+   },
+   "page_kind": "studentship",
    "page_fit": {
     "methods": [
      "問卷",
      "程式與統計"
     ]
    },
-   "page_funding": {
-    "fee": "funded"
-   },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "studentship",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞士",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -3076,29 +3568,35 @@
    "title_guessed": false,
    "found_via": "data visualization",
    "topic_boost": 3,
-   "enrich_attempts": 2,
-   "score_version": 17,
+   "page_score": 0,
+   "page_topics": [],
    "page_tools": [
     "Python"
    ],
-   "country_zh": "荷蘭",
    "page_penalties": [
     "基因體學",
     "農業生態"
    ],
-   "page_funding": {
-    "fee": "funded",
-    "pay": "Salary indication €3204"
-   },
-   "page_supervisor": "Dr Derek Bickhart",
-   "page_kind": "job",
    "page_fit": {
     "methods": [
      "程式與統計"
     ]
    },
+   "page_funding": {
+    "fee": "funded",
+    "pay": "Salary indication €3204"
+   },
+   "page_languages": [],
+   "page_supervisor": "Dr Derek Bickhart",
+   "page_kind": "job",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "query_ok": false,
+   "employment": "TEMPORARY",
+   "enrich_attempts": 3,
+   "country_zh": "荷蘭",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -3302,7 +3800,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "量子元件"
    ],
@@ -3424,7 +3922,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-11-19",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "量子元件"
    ],
@@ -3908,7 +4406,7 @@
     ]
    },
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -3972,7 +4470,7 @@
     ]
    },
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -4034,7 +4532,7 @@
     ]
    },
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "材料合成"
@@ -4046,7 +4544,6 @@
     "數學最佳化"
    ],
    "tools": [
-    "Python",
     "PyTorch/TensorFlow",
     "模擬建模"
    ],
@@ -4097,7 +4594,7 @@
     ]
    },
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -4106,14 +4603,13 @@
     "經濟商管"
    ],
    "tools": [
-    "Python",
     "C++/C#"
    ],
    "funding": {},
    "languages": [],
    "supervisor": "",
    "expired": false,
-   "fit_score": 1,
+   "fit_score": 0,
    "fit_why": [],
    "fit_gap": [],
    "fit_block": [],
@@ -4218,7 +4714,7 @@
    },
    "first_seen": "2026-11-18",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 5,
    "topics": [
@@ -5280,13 +5776,12 @@
    "title_guessed": false,
    "found_via": "usability",
    "topic_boost": 3,
-   "page_score": 0,
-   "page_topics": [],
+   "enrich_attempts": 3,
+   "score_version": 17,
    "page_tools": [
     "參與式研究"
    ],
-   "page_penalties": [],
-   "page_fit": {},
+   "country_zh": "荷蘭",
    "page_funding": {
     "pay": "Salary indication €3204"
    },
@@ -5295,14 +5790,8 @@
    ],
    "page_supervisor": "Dr Anne Loeber",
    "page_kind": "job",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "query_ok": false,
-   "employment": "TEMPORARY",
-   "enrich_attempts": 3,
-   "country_zh": "荷蘭",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -5351,16 +5840,20 @@
    "title_guessed": false,
    "found_via": "accessibility",
    "topic_boost": 3,
-   "page_score": 0,
-   "page_topics": [],
+   "enrich_attempts": 3,
+   "score_version": 17,
    "page_tools": [
     "焦點團體",
     "工作坊",
     "參與式研究"
    ],
+   "country_zh": "荷蘭",
    "page_penalties": [
     "藥學腫瘤"
    ],
+   "page_funding": {
+    "pay": "Salary indication €3204"
+   },
    "page_fit": {
     "near": [
      "行為改變"
@@ -5369,20 +5862,8 @@
      "訪談"
     ]
    },
-   "page_funding": {
-    "pay": "Salary indication €3204"
-   },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "query_ok": false,
-   "employment": "TEMPORARY",
-   "enrich_attempts": 3,
-   "country_zh": "荷蘭",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "藥學腫瘤"
@@ -5457,7 +5938,7 @@
    "country_zh": "英國",
    "first_seen": "2026-11-18",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -5504,12 +5985,16 @@
    "title_guessed": false,
    "found_via": "human factors",
    "topic_boost": 3,
-   "page_score": 0,
-   "page_topics": [],
+   "enrich_attempts": 3,
+   "score_version": 17,
    "page_tools": [
     "訪談"
    ],
-   "page_penalties": [],
+   "country_zh": "荷蘭",
+   "page_funding": {
+    "pay": "Salary indication €3204"
+   },
+   "page_supervisor": "Professor Michel van Eeten",
    "page_fit": {
     "methods": [
      "訪談",
@@ -5517,20 +6002,8 @@
      "程式與統計"
     ]
    },
-   "page_funding": {
-    "pay": "Salary indication €3204"
-   },
-   "page_languages": [],
-   "page_supervisor": "Professor Michel van Eeten",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "query_ok": false,
-   "employment": "TEMPORARY",
-   "enrich_attempts": 3,
-   "country_zh": "荷蘭",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -5573,25 +6046,15 @@
    "title_guessed": false,
    "found_via": "data visualization",
    "topic_boost": 3,
-   "page_score": 0,
-   "page_topics": [],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
+   "enrich_attempts": 3,
+   "score_version": 17,
+   "country_zh": "荷蘭",
    "page_funding": {
     "pay": "Salary indication €3204"
    },
-   "page_languages": [],
-   "page_supervisor": "",
    "page_kind": "job",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "query_ok": false,
-   "employment": "TEMPORARY",
-   "enrich_attempts": 3,
-   "country_zh": "荷蘭",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -5654,14 +6117,13 @@
     ]
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
    "topics": [],
    "fields": [],
    "tools": [
-    "Python",
     "C++/C#"
    ],
    "funding": {
@@ -5717,14 +6179,13 @@
     ]
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
    "topics": [],
    "fields": [],
    "tools": [
-    "Python",
     "C++/C#"
    ],
    "funding": {},
@@ -5774,7 +6235,7 @@
     ]
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -5839,7 +6300,7 @@
     ]
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -6429,7 +6890,7 @@
     ]
    },
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -6559,7 +7020,7 @@
     ]
    },
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 3,
@@ -6676,7 +7137,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 3,
    "topics": [
@@ -6861,7 +7322,7 @@
     ]
    },
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "量子元件",
@@ -6923,7 +7384,7 @@
     "基礎物理"
    ],
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基礎物理"
@@ -6981,7 +7442,7 @@
     ]
    },
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -7042,7 +7503,7 @@
     ]
    },
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -7103,7 +7564,7 @@
     ]
    },
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "能源工程"
@@ -7111,9 +7572,7 @@
    "topic_score": 0,
    "topics": [],
    "fields": [],
-   "tools": [
-    "Python"
-   ],
+   "tools": [],
    "funding": {},
    "languages": [],
    "supervisor": "Dr. Pedro",
@@ -7153,7 +7612,7 @@
    },
    "page_kind": "job",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -7209,7 +7668,7 @@
     ]
    },
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -7266,7 +7725,7 @@
    },
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -7771,7 +8230,7 @@
     ]
    },
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "化學分析"
@@ -7890,7 +8349,7 @@
     ]
    },
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -7956,7 +8415,7 @@
     ]
    },
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基礎物理",
@@ -8565,7 +9024,7 @@
     ]
    },
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -8574,7 +9033,6 @@
     "數學最佳化"
    ],
    "tools": [
-    "Python",
     "MATLAB",
     "C++/C#",
     "工作坊"
@@ -9506,7 +9964,7 @@
    },
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "材料合成",
     "化學分析"
@@ -10125,7 +10583,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "材料合成"
    ],
@@ -10388,7 +10846,7 @@
    },
    "first_seen": "2026-11-14",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -10578,7 +11036,7 @@
    "page_supervisor": "Prof. Sebastijan Dumancic",
    "page_kind": "job",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -10680,7 +11138,7 @@
    "score_version": 17,
    "country_zh": "瑞典",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -10729,7 +11187,7 @@
    "page_supervisor": "Prof. Sebastijan Dumancic",
    "page_kind": "job",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -11480,7 +11938,7 @@
     ]
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 3,
@@ -11906,7 +12364,7 @@
    },
    "first_seen": "2026-11-13",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "農業生態"
    ],
@@ -11973,7 +12431,7 @@
     ]
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 5,
@@ -12046,7 +12504,7 @@
     ]
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "能源工程"
@@ -12109,7 +12567,7 @@
     "農業生態"
    ],
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "農業生態"
@@ -12170,7 +12628,7 @@
     ]
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "材料合成",
@@ -12229,7 +12687,7 @@
     "化學分析"
    ],
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "能源工程",
@@ -12300,7 +12758,7 @@
     ]
    },
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 2,
@@ -12309,16 +12767,14 @@
    ],
    "fields": [],
    "tools": [
-    "Python",
     "Arduino",
-    "3D 列印",
-    "原型製作"
+    "3D 列印"
    ],
    "funding": {},
    "languages": [],
    "supervisor": "",
    "expired": false,
-   "fit_score": 2,
+   "fit_score": 0,
    "fit_why": [
     "使用者研究"
    ],
@@ -12326,7 +12782,7 @@
     "需要工程模擬"
    ],
    "fit_block": [],
-   "fit_band": "stretch",
+   "fit_band": "弱相關",
    "kind": "job",
    "rank_band": "11-50",
    "rank_order": 1
@@ -12603,7 +13059,7 @@
    },
    "page_kind": "job",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "材料合成"
@@ -12673,7 +13129,7 @@
     ]
    },
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "材料合成",
@@ -12856,7 +13312,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -12976,7 +13432,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "基因體學"
    ],
@@ -13421,7 +13877,7 @@
     ]
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -13874,7 +14330,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "農業生態",
     "化學分析"
@@ -14264,7 +14720,7 @@
     "基因體學"
    ],
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -14324,7 +14780,7 @@
     ]
    },
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -14380,7 +14836,7 @@
    ],
    "page_kind": "studentship",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "量子元件",
@@ -14628,7 +15084,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-11-10",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 3,
    "topics": [
@@ -14754,7 +15210,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-11-10",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -14948,7 +15404,7 @@
    },
    "first_seen": "2026-11-10",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 7,
    "topics": [
@@ -15073,7 +15529,7 @@
     ]
    },
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -15205,7 +15661,7 @@
    },
    "page_kind": "job",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -15881,7 +16337,7 @@
     ]
    },
    "first_seen": "2026-11-09",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -16032,7 +16488,7 @@
     ]
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 5,
@@ -16096,7 +16552,7 @@
     ]
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -16222,7 +16678,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-11-07",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 3,
    "topics": [
@@ -16302,7 +16758,7 @@
    },
    "first_seen": "2026-11-07",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "化學分析"
    ],
@@ -16709,7 +17165,7 @@
     ]
    },
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -17094,7 +17550,7 @@
    },
    "first_seen": "2026-11-06",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 3,
    "topics": [
@@ -17354,7 +17810,7 @@
    },
    "first_seen": "2026-11-06",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "能源工程"
    ],
@@ -17672,7 +18128,7 @@
     "能源工程"
    ],
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "量子元件",
@@ -17734,7 +18190,7 @@
     ]
    },
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -17800,7 +18256,7 @@
     ]
    },
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "農業生態"
@@ -17809,7 +18265,6 @@
    "topics": [],
    "fields": [],
    "tools": [
-    "Python",
     "MATLAB",
     "工作坊"
    ],
@@ -17854,7 +18309,7 @@
    },
    "page_kind": "job",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -17900,7 +18355,7 @@
    "country_zh": "瑞典",
    "page_kind": "job",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -18087,7 +18542,7 @@
     ]
    },
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -19101,7 +19556,7 @@
     ]
    },
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "能源工程"
@@ -19238,7 +19693,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -19412,7 +19867,7 @@
    "country_zh": "瑞典",
    "page_kind": "job",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -19466,7 +19921,7 @@
     ]
    },
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -19531,7 +19986,7 @@
     ]
    },
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "材料合成"
@@ -19590,7 +20045,7 @@
    ],
    "page_supervisor": "Professor Anders Ansell",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -19644,7 +20099,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -19701,7 +20156,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "化學分析"
@@ -19771,7 +20226,7 @@
     ]
    },
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基礎物理"
@@ -19833,7 +20288,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 2,
@@ -19892,7 +20347,7 @@
     ]
    },
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -19956,7 +20411,7 @@
     ]
    },
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -20015,7 +20470,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -20083,7 +20538,7 @@
     ]
    },
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "農業生態",
@@ -20214,7 +20669,7 @@
     ]
    },
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -20301,7 +20756,7 @@
     ]
    },
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 9,
@@ -20384,7 +20839,7 @@
     ]
    },
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 5,
@@ -20656,7 +21111,7 @@
    },
    "first_seen": "2026-11-04",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "材料合成"
    ],
@@ -20795,7 +21250,7 @@
     ]
    },
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "化學分析"
@@ -20873,7 +21328,7 @@
     ]
    },
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 6,
@@ -20890,7 +21345,6 @@
     "訪談",
     "工作坊",
     "田野／民族誌",
-    "原型製作",
     "參與式研究",
     "模擬建模"
    ],
@@ -20898,7 +21352,7 @@
    "languages": [],
    "supervisor": "",
    "expired": false,
-   "fit_score": 10,
+   "fit_score": 9,
    "fit_why": [
     "人機互動",
     "互動設計",
@@ -20950,7 +21404,7 @@
     ]
    },
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 2,
@@ -20961,15 +21415,12 @@
     "光電半導體",
     "影像視覺"
    ],
-   "tools": [
-    "Python",
-    "原型製作"
-   ],
+   "tools": [],
    "funding": {},
    "languages": [],
    "supervisor": "",
    "expired": false,
-   "fit_score": 3,
+   "fit_score": 2,
    "fit_why": [
     "無障礙"
    ],
@@ -21009,7 +21460,7 @@
    },
    "page_kind": "job",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -21062,7 +21513,7 @@
    "page_kind": "studentship",
    "postdoc_suspect": true,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -21123,7 +21574,7 @@
     ]
    },
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -21499,7 +21950,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-11-03",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "基因體學",
     "農業生態"
@@ -21837,7 +22288,7 @@
     ]
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -21906,7 +22357,7 @@
     ]
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -21972,7 +22423,7 @@
     ]
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -22023,7 +22474,7 @@
    ],
    "country_zh": "瑞典",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -22628,7 +23079,7 @@
    },
    "first_seen": "2026-11-02",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "材料合成"
    ],
@@ -24683,7 +25134,7 @@
     ]
    },
    "first_seen": "2026-11-02",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基礎物理"
@@ -25159,7 +25610,7 @@
     ]
    },
    "first_seen": "2026-10-31",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基礎物理",
@@ -27321,20 +27772,18 @@
     ]
    },
    "first_seen": "2026-10-30",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
    "topics": [],
    "fields": [],
-   "tools": [
-    "原型製作"
-   ],
+   "tools": [],
    "funding": {},
    "languages": [],
    "supervisor": "",
    "expired": false,
-   "fit_score": 1,
+   "fit_score": 0,
    "fit_why": [],
    "fit_gap": [],
    "fit_block": [],
@@ -27643,7 +28092,7 @@
     ]
    },
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "量子元件"
@@ -27704,7 +28153,7 @@
    ],
    "page_supervisor": "Dr. Valérie Pattyn",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -27767,7 +28216,7 @@
     ]
    },
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "量子元件",
@@ -28024,7 +28473,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-10-29",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "基因體學"
    ],
@@ -28882,7 +29331,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-10-28",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "基因體學",
     "農業生態"
@@ -29515,7 +29964,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-10-28",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "基因體學",
     "生醫材料"
@@ -30453,7 +30902,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-10-28",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -31338,7 +31787,7 @@
    },
    "first_seen": "2026-10-28",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 3,
    "topics": [
@@ -31395,7 +31844,7 @@
    "country_zh": "芬蘭",
    "page_kind": "studentship",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -31578,7 +32027,7 @@
    "page_kind": "studentship",
    "first_seen": "2026-10-28",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "基因體學",
     "農業生態",
@@ -31647,7 +32096,7 @@
    },
    "first_seen": "2026-10-28",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 3,
    "topics": [
@@ -31987,7 +32436,7 @@
     ]
    },
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "量子元件"
@@ -31997,9 +32446,7 @@
    "fields": [
     "量子"
    ],
-   "tools": [
-    "原型製作"
-   ],
+   "tools": [],
    "funding": {
     "pay": "Salary range: €3204"
    },
@@ -32876,7 +33323,7 @@
     ]
    },
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -33170,7 +33617,7 @@
    },
    "first_seen": "2026-10-28",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 0,
    "topics": [],
@@ -33719,7 +34166,7 @@
     ]
    },
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "藥學腫瘤"
@@ -33729,9 +34176,7 @@
    "fields": [
     "交通移動"
    ],
-   "tools": [
-    "Python"
-   ],
+   "tools": [],
    "funding": {
     "pay": "€3204"
    },
@@ -33856,7 +34301,7 @@
     ]
    },
    "first_seen": "2026-10-27",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 7,
@@ -34268,7 +34713,7 @@
     ]
    },
    "first_seen": "2026-10-27",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "藥學腫瘤"
@@ -34575,7 +35020,7 @@
    },
    "page_kind": "job",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -34637,7 +35082,7 @@
     ]
    },
    "first_seen": "2026-10-26",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基礎物理"
@@ -36037,7 +36482,7 @@
    },
    "page_kind": "job",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -36603,7 +37048,7 @@
    },
    "first_seen": "2026-10-22",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "基因體學",
     "農業生態",
@@ -36954,7 +37399,7 @@
    },
    "first_seen": "2026-10-22",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -37026,7 +37471,7 @@
     ]
    },
    "first_seen": "2026-10-22",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基礎物理",
@@ -38413,7 +38858,7 @@
     ]
    },
    "first_seen": "2026-10-20",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -39294,7 +39739,7 @@
     ]
    },
    "first_seen": "2026-10-19",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -39649,7 +40094,7 @@
    },
    "page_kind": "job",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 3,
@@ -39830,7 +40275,7 @@
    ],
    "country_zh": "瑞典",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -39881,7 +40326,7 @@
    ],
    "country_zh": "瑞典",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -39931,7 +40376,7 @@
    ],
    "country_zh": "瑞典",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -40410,7 +40855,7 @@
    ],
    "country_zh": "瑞典",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -40461,7 +40906,7 @@
    ],
    "page_kind": "job",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -40740,7 +41185,7 @@
     ]
    },
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -41470,7 +41915,7 @@
     ]
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -43733,7 +44178,7 @@
     ]
    },
    "first_seen": "2026-10-12",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -43802,7 +44247,7 @@
    },
    "first_seen": "2026-10-12",
    "last_seen": "2026-11-22",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 2,
    "topics": [
@@ -44777,164 +45222,6 @@
    "rank_order": 3
   },
   {
-   "id": "5d5dd6264ddf46c7",
-   "source": "academictransfer",
-   "source_name": "AcademicTransfer（荷蘭各大學，含 TU Delft）",
-   "university": "Delft University of Technology (TU Delft)",
-   "country": "NL",
-   "title": "PhD position \"6G-Native Distributed Intelligence for Physical AI\"",
-   "url": "https://www.academictransfer.com/en/jobs/364574/phd-position-6g-native-distributed-intelligence-for-physical-ai/",
-   "city": "Delft",
-   "location": "Delft, NL",
-   "department": "",
-   "posted": "2026-10-08",
-   "deadline": "2026-11-01",
-   "summary": "Join the Dutch 6G flagship project to help shape the future of communications. Job description Join the frontier of innovation in 6G: the future of mobile networks technology! In the Netherlands, a unique alliance of 60 top-notch ICT companies, semiconductor firms, and research institutions has united to spearhead specific aspects of 6G: (1) software antennas, (2) AI-driven network software, and (",
-   "title_guessed": false,
-   "found_via": "",
-   "topic_boost": 0,
-   "page_score": 0,
-   "page_topics": [],
-   "page_tools": [],
-   "score_version": 7,
-   "employment": "TEMPORARY",
-   "enrich_attempts": 1,
-   "first_seen": "2026-10-08",
-   "last_seen": "2026-10-08",
-   "status": "closed",
-   "topic_score": 0,
-   "topics": [],
-   "fields": [
-    "光電半導體"
-   ],
-   "tools": [],
-   "rank_band": "11-50",
-   "rank_order": 1
-  },
-  {
-   "id": "4699edaf4267daf5",
-   "source": "academictransfer",
-   "source_name": "AcademicTransfer（荷蘭各大學，含 TU Delft）",
-   "university": "Delft University of Technology (TU Delft)",
-   "country": "NL",
-   "title": "PhD position \"6G resilience planning\"",
-   "url": "https://www.academictransfer.com/en/jobs/364575/phd-position-6g-resilience-planning/",
-   "city": "Delft",
-   "location": "Delft, NL",
-   "department": "",
-   "posted": "2026-10-08",
-   "deadline": "2026-11-01",
-   "summary": "Join the Dutch 6G flagship project to help shape the future of communications. Job description Join the frontier of innovation in 6G: the future of mobile networks technology! In the Netherlands, a unique alliance of 60 top-notch ICT companies, semiconductor firms, and research institutions has united to spearhead specific aspects of 6G: (1) software antennas, (2) AI-driven network software, and (",
-   "title_guessed": false,
-   "found_via": "",
-   "topic_boost": 0,
-   "page_score": 0,
-   "page_topics": [],
-   "page_tools": [],
-   "score_version": 7,
-   "employment": "TEMPORARY",
-   "enrich_attempts": 1,
-   "first_seen": "2026-10-08",
-   "last_seen": "2026-10-08",
-   "status": "closed",
-   "topic_score": 0,
-   "topics": [],
-   "fields": [
-    "光電半導體"
-   ],
-   "tools": [],
-   "rank_band": "11-50",
-   "rank_order": 1
-  },
-  {
-   "id": "6d3b4b093933c2ff",
-   "source": "academictransfer",
-   "source_name": "AcademicTransfer（荷蘭各大學，含 TU Delft）",
-   "university": "University of Amsterdam (UvA)",
-   "country": "NL",
-   "title": "PhD Position in Political Science: Militarization and Democratic Erosion in Latin America",
-   "url": "https://www.academictransfer.com/en/jobs/364581/phd-position-in-political-science-militarization-and-democratic-erosion-in-latin-america/",
-   "city": "Amsterdam",
-   "location": "Amsterdam, NL",
-   "department": "",
-   "posted": "2026-10-08",
-   "deadline": "2026-11-06",
-   "summary": "The Department of Political Science is looking for a PhD candidate to work in the “ Doctoral Network Democratic Institutions and Violence Network in Europe ( DIViNE )” project, funded by the HORIZON MSCA action. The candidate will be supervised by Dr. Abbey Steele (University of Amsterdam) and Dr. Juan Masullo (University of Milan) and join a network of 10 PhD candidates across five universities. ",
-   "title_guessed": false,
-   "found_via": "",
-   "topic_boost": 0,
-   "page_score": 0,
-   "page_topics": [],
-   "page_tools": [
-    "焦點團體",
-    "工作坊",
-    "田野／民族誌",
-    "混合方法"
-   ],
-   "score_version": 7,
-   "employment": "TEMPORARY",
-   "enrich_attempts": 1,
-   "first_seen": "2026-10-08",
-   "last_seen": "2026-10-08",
-   "status": "closed",
-   "topic_score": 0,
-   "topics": [],
-   "fields": [],
-   "tools": [
-    "焦點團體",
-    "工作坊",
-    "田野／民族誌",
-    "混合方法"
-   ],
-   "rank_band": "11-50",
-   "rank_order": 1
-  },
-  {
-   "id": "5a2dba4aeede9e12",
-   "source": "academictransfer",
-   "source_name": "AcademicTransfer（荷蘭各大學，含 TU Delft）",
-   "university": "University of Amsterdam (UvA)",
-   "country": "NL",
-   "title": "PhD Position in Political Science",
-   "url": "https://www.academictransfer.com/en/jobs/364580/phd-position-in-political-science/",
-   "city": "Amsterdam",
-   "location": "Amsterdam, NL",
-   "department": "",
-   "posted": "2026-10-08",
-   "deadline": "2026-11-11",
-   "summary": "The Department of Political Science is looking for a PhD candidate to work in the “ Doctoral Network Democratic Institutions and Violence Network in Europe ( DIViNE )” project, funded by the HORIZON MSCA action. The candidate will be supervised by Dr. Ursula Daxecker (University of Amsterdam and Max Planck Institute for Political and Social Science) and Dr. Hanne Fjelde (University of Uppsala) and",
-   "title_guessed": false,
-   "found_via": "",
-   "topic_boost": 0,
-   "page_score": 0,
-   "page_topics": [],
-   "page_tools": [
-    "SPSS/Stata",
-    "工作坊",
-    "田野／民族誌",
-    "混合方法"
-   ],
-   "score_version": 7,
-   "employment": "TEMPORARY",
-   "enrich_attempts": 1,
-   "first_seen": "2026-10-08",
-   "last_seen": "2026-10-08",
-   "status": "closed",
-   "topic_score": 0,
-   "topics": [],
-   "fields": [
-    "社會心理"
-   ],
-   "tools": [
-    "SPSS/Stata",
-    "工作坊",
-    "田野／民族誌",
-    "混合方法"
-   ],
-   "rank_band": "11-50",
-   "rank_order": 1
-  },
-  {
    "id": "98b69e4ffafb17dc",
    "source": "academictransfer_hci",
    "source_name": "AcademicTransfer（HCI 關鍵字搜尋）",
@@ -44997,77 +45284,6 @@
    "kind": "job",
    "rank_band": "101-200",
    "rank_order": 3
-  },
-  {
-   "id": "4cf6964746535837",
-   "source": "academictransfer",
-   "source_name": "AcademicTransfer（荷蘭各大學，含 TU Delft）",
-   "university": "Universitair Medisch Centrum Utrecht (UMC Utrecht)",
-   "country": "NL",
-   "title": "Arts-onderzoeker/promovendus Van Creveldkliniek",
-   "url": "https://www.academictransfer.com/en/jobs/364577/arts-onderzoekerpromovendus-van-creveldkliniek/",
-   "city": "Utrecht",
-   "location": "Utrecht, NL",
-   "department": "",
-   "posted": "2026-10-08",
-   "deadline": "2026-10-29",
-   "summary": "Als arts-onderzoeker voer je sterk klinisch gericht werk uit dat draait om directe impact op patiënten met rodebloedcelziekten. Je bent verantwoordelijk voor de follow-up van patiënten binnen twee lopende internationale, investigator-geïnitieerde (niet-commerciële) klinische studies. Daarbij houd je nauwlettend toezicht op de veiligheid en effectiviteit van de toegepaste protocollen. Daarnaast ben",
-   "title_guessed": false,
-   "found_via": "",
-   "topic_boost": 0,
-   "page_score": 0,
-   "page_topics": [],
-   "page_tools": [
-    "RCT"
-   ],
-   "score_version": 7,
-   "employment": "PART_TIME",
-   "enrich_attempts": 1,
-   "first_seen": "2026-10-08",
-   "last_seen": "2026-10-08",
-   "status": "closed",
-   "topic_score": 0,
-   "topics": [],
-   "fields": [],
-   "tools": [
-    "RCT"
-   ],
-   "rank_band": "",
-   "rank_order": 99
-  },
-  {
-   "id": "f45270dafa6a11e0",
-   "source": "euraxess",
-   "source_name": "EURAXESS（全歐洲）",
-   "university": "University of Luxembourg",
-   "country": "EU",
-   "title": "MSCA-Doctoral Network PhD position: Restoring aberrant cell differentiation with peptidic β-catenin ligands",
-   "url": "https://euraxess.ec.europa.eu/jobs/471245",
-   "city": "",
-   "location": "",
-   "department": "",
-   "posted": "2026-10-07",
-   "deadline": "2026-10-31",
-   "summary": "Training program to engage flexible and disordered protein targets for therapeutic development:The oncogene β-catenin as showcase Prof. Daniel AbankwaUniversity of Luxembourg",
-   "title_guessed": false,
-   "found_via": "",
-   "topic_boost": 0,
-   "page_score": 0,
-   "page_topics": [],
-   "page_tools": [],
-   "score_version": 7,
-   "enrich_attempts": 1,
-   "first_seen": "2026-10-08",
-   "last_seen": "2026-10-08",
-   "status": "closed",
-   "topic_score": 0,
-   "topics": [],
-   "fields": [
-    "生命科學"
-   ],
-   "tools": [],
-   "rank_band": "201-500",
-   "rank_order": 4
   },
   {
    "id": "f9f9cbd52ed37873",
@@ -45182,39 +45398,6 @@
    ],
    "rank_band": "未列入",
    "rank_order": 6
-  },
-  {
-   "id": "a0a8f9caa7bc93e2",
-   "source": "academictransfer_hci",
-   "source_name": "AcademicTransfer（HCI 關鍵字搜尋）",
-   "university": "Amsterdam UMC",
-   "country": "NL",
-   "title": "PhD position in organoids for personalized antiviral testing",
-   "url": "https://www.academictransfer.com/en/jobs/364518/phd-position-in-organoids-for-personalized-antiviral-testing/",
-   "city": "Amsterdam",
-   "location": "Amsterdam, NL",
-   "department": "",
-   "posted": "2026-10-07",
-   "deadline": "2026-10-21",
-   "summary": "For rapid control of virus outbreaks, fast availability of antivirals is a major bottleneck. In DETECTIVE, innovative models will be used for setting up an antiviral testing pipeline without the need for animals models. This doctoral project will focus on developing patient-derived organotypic models to test and optimise broad-spectrum antiviral therapies. Organotypic models, such as human organoi",
-   "title_guessed": false,
-   "found_via": "human factors",
-   "topic_boost": 3,
-   "enrich_attempts": 1,
-   "score_version": 7,
-   "first_seen": "2026-10-07",
-   "last_seen": "2026-10-08",
-   "status": "closed",
-   "topic_score": 1,
-   "topics": [
-    "HCI 關鍵字搜尋（弱）"
-   ],
-   "fields": [
-    "醫療"
-   ],
-   "tools": [],
-   "rank_band": "未列入",
-   "rank_order": 5
   },
   {
    "id": "0e7202c168744783",
@@ -45856,7 +46039,7 @@
     ]
    },
    "first_seen": "2026-10-03",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -45963,44 +46146,6 @@
      "url": "https://www.academictransfer.com/en/jobs/364318/promovendus-voor-het-project-magic-more-than-a-tool-the-relational-meaning-of-embodied-agents-in-long-term-care/"
     }
    ]
-  },
-  {
-   "id": "f28251e9e7548af4",
-   "source": "academictransfer_hci",
-   "source_name": "AcademicTransfer（HCI 關鍵字搜尋）",
-   "university": "Amsterdam UMC",
-   "country": "NL",
-   "title": "PhD neural organoids to predict neuroinvasive viruses MSCA-DN",
-   "url": "https://www.academictransfer.com/en/jobs/364391/phd-neural-organoids-to-predict-neuroinvasive-viruses-msca-dn/",
-   "city": "Amsterdam",
-   "location": "Amsterdam, NL",
-   "department": "",
-   "posted": "2026-10-01",
-   "deadline": "2026-10-08",
-   "summary": "We are seeking a highly motivated and talented individual to work as a doctoral candidate on the MSCA-DN DETECTIVE project. For rapid control of virus outbreaks, fast availability of antivirals is a major bottleneck. In DETECTIVE, innovative models will be used for setting up an antiviral testing pipeline without the need for animals models. This doctoral project will focus on developing patient-d",
-   "title_guessed": false,
-   "found_via": "human factors",
-   "topic_boost": 3,
-   "enrich_attempts": 1,
-   "page_score": 2,
-   "page_topics": [
-    "VR XR AR"
-   ],
-   "score_version": 7,
-   "first_seen": "2026-10-01",
-   "last_seen": "2026-10-08",
-   "status": "closed",
-   "topic_score": 3,
-   "topics": [
-    "VR XR AR",
-    "HCI 關鍵字搜尋（弱）"
-   ],
-   "fields": [
-    "醫療"
-   ],
-   "tools": [],
-   "rank_band": "未列入",
-   "rank_order": 5
   },
   {
    "id": "e4dd810ec58732aa",
@@ -47367,7 +47512,7 @@
     ]
    },
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基礎物理",
@@ -48782,35 +48927,6 @@
    "rank_order": 2
   },
   {
-   "id": "5f47dee572f742d5",
-   "source": "lu",
-   "source_name": "Lunds universitet",
-   "university": "",
-   "country": "SE",
-   "title": "Doctoral student in Computer Science with focus on AI engineering",
-   "url": "https://lu.varbi.com/en/what:job/jobID:968464/",
-   "city": "Lund",
-   "location": "",
-   "department": "",
-   "posted": "",
-   "deadline": "2026-10-08",
-   "summary": "Description of the workplace The doctoral student will be employed at the Department of Computer Science, where research on engineering of large-scale software-intensive systems is conducted in the So",
-   "title_guessed": false,
-   "found_via": "",
-   "topic_boost": 0,
-   "enrich_attempts": 3,
-   "score_version": 7,
-   "first_seen": "2026-09-18",
-   "last_seen": "2026-10-08",
-   "status": "closed",
-   "topic_score": 0,
-   "topics": [],
-   "fields": [],
-   "tools": [],
-   "rank_band": "51-100",
-   "rank_order": 2
-  },
-  {
    "id": "d5b1ca3148cbc45d",
    "source": "the_unijobs",
    "source_name": "THE Unijobs（英國為主）",
@@ -49390,7 +49506,7 @@
    ],
    "page_supervisor": "Associate Professor Nicolò Maccaferri",
    "first_seen": "2026-09-15",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -49449,7 +49565,7 @@
    ],
    "page_supervisor": "Associate Professor Nicolò Maccaferri",
    "first_seen": "2026-09-15",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -49707,44 +49823,6 @@
    "kind": "job",
    "rank_band": "101-200",
    "rank_order": 3
-  },
-  {
-   "id": "707ce4a8fe401109",
-   "source": "academictransfer_hci",
-   "source_name": "AcademicTransfer（HCI 關鍵字搜尋）",
-   "university": "Delft University of Technology (TU Delft)",
-   "country": "NL",
-   "title": "PhD Position Future Energy Infrastructure Planning Under Uncertainty in collaboration with Stedin",
-   "url": "https://www.academictransfer.com/en/jobs/363810/phd-position-future-energy-infrastructure-planning-under-uncertainty-in-collaboration-with-stedin/",
-   "city": "Delft",
-   "location": "Delft, NL",
-   "department": "",
-   "posted": "2026-09-08",
-   "deadline": "2026-10-08",
-   "summary": "Do you want to develop innovative solutions to support urgent energy infrastructure planning challenges? Do you want to have direct real-world impact by working closely with the Dutch distribution grid operator Stedin? Job description Grid operators, such as Stedin, must urgently plan near-term investments in energy infrastructure to ensure a carbon-neutral, robust, adequate, cost-effective, and s",
-   "title_guessed": false,
-   "found_via": "interaction design",
-   "topic_boost": 3,
-   "enrich_attempts": 8,
-   "score_version": 7,
-   "page_tools": [
-    "Python"
-   ],
-   "first_seen": "2026-09-11",
-   "last_seen": "2026-10-08",
-   "status": "closed",
-   "topic_score": 1,
-   "topics": [
-    "HCI 關鍵字搜尋（弱）"
-   ],
-   "fields": [
-    "能源"
-   ],
-   "tools": [
-    "Python"
-   ],
-   "rank_band": "11-50",
-   "rank_order": 1
   },
   {
    "id": "ffd40d31cbc70cc9",
@@ -50468,7 +50546,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-09-11",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-11-23",
    "status": "open",
    "penalties": [
     "資安底層"
