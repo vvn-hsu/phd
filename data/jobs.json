@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T12:01:50+00:00",
- "date": "2026-12-23",
+ "generated_at": "2026-12-24T12:10:39+00:00",
+ "date": "2026-12-24",
  "topic_thresholds": {
   "broad": 2,
   "strict": 6
@@ -16,14 +16,14 @@
   "未列入"
  ],
  "counts": {
-  "open": 211,
-  "new_today": 11,
-  "closed_kept": 709,
-  "hci_broad": 14,
+  "open": 256,
+  "new_today": 24,
+  "closed_kept": 675,
+  "hci_broad": 26,
   "expired": 1,
   "postdoc_suspect": 22,
-  "fit_strong": 1,
-  "fit_good": 5
+  "fit_strong": 5,
+  "fit_good": 6
  },
  "sources": [
   {
@@ -32,10 +32,10 @@
    "country": "NL",
    "country_zh": "荷蘭",
    "homepage": "https://www.academictransfer.com/en/jobs?q=human-computer+interaction",
-   "status": "error",
-   "count": 0,
-   "url_used": "",
-   "error": "https://www.academictransfer.com/en/jobs?q=human-computer+interaction -> HTTP 503; https://www.academictransfer.com/en/jobs?q=interaction+design -> HTTP 503; https://www.academictransfer.com/en/jobs?q=user+experience -> HTTP 503; https://www.academictransfer.com/en/jobs?q=usability -> HTTP 503; https://www.academictransfer.com/en/jobs?q=human-centered+design -> HTTP 503; https://www.academictransf"
+   "status": "ok",
+   "count": 31,
+   "url_used": "14 個搜尋網址",
+   "error": ""
   },
   {
    "id": "euraxess_hci",
@@ -44,7 +44,7 @@
    "country_zh": "跨國／歐洲",
    "homepage": "https://euraxess.ec.europa.eu/jobs/search?keywords=human-computer%20interaction",
    "status": "ok",
-   "count": 3,
+   "count": 5,
    "url_used": "10 個搜尋網址",
    "error": ""
   },
@@ -54,10 +54,10 @@
    "country": "NL",
    "country_zh": "荷蘭",
    "homepage": "https://www.academictransfer.com/en/jobs/",
-   "status": "error",
-   "count": 0,
-   "url_used": "",
-   "error": "https://www.academictransfer.com/en/jobs/?category=phd&sort=date -> HTTP 503; https://www.academictransfer.com/en/jobs/?category=phd -> HTTP 503; https://www.academictransfer.com/en/jobs/ -> HTTP 503"
+   "status": "ok",
+   "count": 3,
+   "url_used": "https://www.academictransfer.com/en/jobs/?category=phd&sort=date",
+   "error": ""
   },
   {
    "id": "euraxess",
@@ -66,8 +66,8 @@
    "country_zh": "跨國／歐洲",
    "homepage": "https://euraxess.ec.europa.eu/jobs/search",
    "status": "ok",
-   "count": 3,
-   "url_used": "https://euraxess.ec.europa.eu/jobs/search?sort%5Bname%5D=created&sort%5Bdirection%5D=DESC&f%5B0%5D=job_research_profile%3A447",
+   "count": 5,
+   "url_used": "https://euraxess.ec.europa.eu/jobs/search?sort%5Bname%5D=created&sort%5Bdirection%5D=DESC",
    "error": ""
   },
   {
@@ -77,7 +77,7 @@
    "country_zh": "英國",
    "homepage": "https://www.jobs.gla.ac.uk/jobs",
    "status": "ok",
-   "count": 4,
+   "count": 6,
    "url_used": "2 個搜尋網址",
    "error": ""
   },
@@ -99,7 +99,7 @@
    "country_zh": "英國",
    "homepage": "https://www.jobs.ac.uk/search/?keywords=PhD",
    "status": "ok",
-   "count": 4,
+   "count": 14,
    "url_used": "https://www.jobs.ac.uk/search/?keywords=PhD&sortOrder=1",
    "error": ""
   },
@@ -121,7 +121,7 @@
    "country_zh": "英國",
    "homepage": "https://www.jobs.ac.uk/search/?keywords=human-computer+interaction",
    "status": "ok",
-   "count": 14,
+   "count": 20,
    "url_used": "10 個搜尋網址",
    "error": ""
   },
@@ -154,7 +154,7 @@
    "country_zh": "瑞典",
    "homepage": "https://uu.varbi.com/en/",
    "status": "ok",
-   "count": 51,
+   "count": 49,
    "url_used": "https://uu.varbi.com/en/",
    "error": ""
   },
@@ -379,6 +379,1653 @@
  },
  "jobs": [
   {
+   "id": "5c57b0dbd3464a71",
+   "source": "academictransfer",
+   "source_name": "AcademicTransfer（荷蘭各大學，含 TU Delft）",
+   "university": "Amsterdam UMC",
+   "country": "NL",
+   "title": "Promovendus valpreventie",
+   "url": "https://www.academictransfer.com/en/jobs/366812/promovendus-valpreventie/",
+   "city": "Amsterdam",
+   "location": "Amsterdam, NL",
+   "department": "",
+   "posted": "2026-12-24",
+   "deadline": "2027-01-07",
+   "summary": "Het hoofdproject richt zich op het gebruik en de inzet van digitale en hybride toepassingen binnen de Ketenaanpak Valpreventie ( Ketenaanpak Valpreventie | VeiligheidNL ). Welke toepassingen bereiken ouderen en professionals? Hoe ervaren zij het gebruik en welke voorwaarden zijn nodig voor implementatie en opschaling? Met praktijkgericht onderzoek breng je kansen, belemmeringen en kennishiaten in ",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [],
+   "page_penalties": [],
+   "page_fit": {},
+   "page_funding": {
+    "pay": "€3217"
+   },
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "TEMPORARY",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [],
+   "tools": [],
+   "funding": {
+    "pay": "€3217"
+   },
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "荷蘭",
+   "kind": "job",
+   "rank_band": "未列入",
+   "rank_order": 6
+  },
+  {
+   "id": "e84b3ea7a2b38611",
+   "source": "academictransfer",
+   "source_name": "AcademicTransfer（荷蘭各大學，含 TU Delft）",
+   "university": "Maastro",
+   "country": "NL",
+   "title": "PhD-candidate in Translational Prostate Cancer Biology",
+   "url": "https://www.academictransfer.com/en/jobs/366811/phd-candidate-in-translational-prostate-cancer-biology/",
+   "city": "Maastricht",
+   "location": "Maastricht, NL",
+   "department": "",
+   "posted": "2026-12-24",
+   "deadline": "2027-02-22",
+   "summary": "Are you passionate about cancer research and curious about how prostate cancer cells and their microenvironment adapt to treatment? Come and join us to combine hands-on laboratory research with patient-derived material and clinical data in translational research. As a team, we are eager to supervise a motivated PhD candidate to investigate the interplay between cancer molecular biology, metabolism",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [
+    "Python",
+    "訪談"
+   ],
+   "page_penalties": [
+    "基因體學",
+    "藥學腫瘤",
+    "化學分析"
+   ],
+   "page_fit": {
+    "methods": [
+     "訪談",
+     "程式與統計"
+    ],
+    "mismatch": [
+     "需要實驗室生醫"
+    ]
+   },
+   "page_funding": {
+    "pay": "Salary indication €3463"
+   },
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "job",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "TEMPORARY",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "基因體學",
+    "藥學腫瘤",
+    "化學分析"
+   ],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [
+    "醫療",
+    "生命科學",
+    "語言"
+   ],
+   "tools": [
+    "Python",
+    "訪談"
+   ],
+   "funding": {
+    "pay": "Salary indication €3463"
+   },
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [
+    "需要實驗室生醫"
+   ],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "荷蘭",
+   "kind": "job",
+   "rank_band": "",
+   "rank_order": 99
+  },
+  {
+   "id": "e781129cc307e3ef",
+   "source": "euraxess_hci",
+   "source_name": "EURAXESS（HCI 關鍵字搜尋）",
+   "university": "Uppsala universitet",
+   "country": "EU",
+   "title": "PhD student with specialization in chemistry in polymer-based solid-state batteries",
+   "url": "https://euraxess.ec.europa.eu/jobs/489996",
+   "city": "Uppsala Geofield",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-24",
+   "deadline": "2027-01-12",
+   "summary": "The Department of Chemistry - Ångström Laboratory conducts research and education in the chemistry field. The department has more than 270 employees and has a turnover of 300 million SEK. At the department's five programs, we conduct very successful research of a high international standard.",
+   "title_guessed": false,
+   "found_via": "human-computer interaction",
+   "topic_boost": 3,
+   "page_score": 2,
+   "page_topics": [
+    "無障礙"
+   ],
+   "page_tools": [],
+   "page_penalties": [
+    "化學分析"
+   ],
+   "page_fit": {},
+   "page_funding": {},
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "query_ok": false,
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "化學分析"
+   ],
+   "topic_score": 1,
+   "topics": [
+    "無障礙",
+    "HCI 關鍵字搜尋（弱）"
+   ],
+   "fields": [
+    "材料化學",
+    "教育"
+   ],
+   "tools": [],
+   "funding": {},
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "跨國／歐洲",
+   "kind": "job",
+   "rank_band": "101-200",
+   "rank_order": 3,
+   "also_at": [
+    {
+     "source": "Uppsala universitet",
+     "url": "https://uu.varbi.com/en/what:job/jobID:1005451/"
+    }
+   ]
+  },
+  {
+   "id": "d5f781343401428d",
+   "source": "euraxess_hci",
+   "source_name": "EURAXESS（HCI 關鍵字搜尋）",
+   "university": "Uppsala universitet",
+   "country": "EU",
+   "title": "PhD student in Industrial Engineering and Management focusing on demand flexibility and resilience in the energy system",
+   "url": "https://euraxess.ec.europa.eu/jobs/489995",
+   "city": "Uppsala Geofield",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-24",
+   "deadline": "2027-01-19",
+   "summary": "The Department of Civil and Industrial Engineering consists of three divisions: Quality Science, Industrial Engineering and Management, and Civil Engineering and Built Environment.",
+   "title_guessed": false,
+   "found_via": "human-computer interaction",
+   "topic_boost": 3,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [
+    "焦點團體"
+   ],
+   "page_penalties": [],
+   "page_fit": {
+    "methods": [
+     "訪談",
+     "問卷"
+    ]
+   },
+   "page_funding": {},
+   "page_languages": [
+    "瑞典文（必要）"
+   ],
+   "page_supervisor": "",
+   "page_kind": "",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "query_ok": false,
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [],
+   "topic_score": 1,
+   "topics": [
+    "HCI 關鍵字搜尋（弱）"
+   ],
+   "fields": [
+    "能源",
+    "經濟商管",
+    "建築城市"
+   ],
+   "tools": [
+    "焦點團體"
+   ],
+   "funding": {},
+   "languages": [
+    "瑞典文（必要）"
+   ],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 1,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [
+    "要會瑞典文"
+   ],
+   "fit_band": "排除",
+   "country_zh": "跨國／歐洲",
+   "kind": "job",
+   "rank_band": "101-200",
+   "rank_order": 3,
+   "also_at": [
+    {
+     "source": "Uppsala universitet",
+     "url": "https://uu.varbi.com/en/what:job/jobID:1004969/"
+    }
+   ]
+  },
+  {
+   "id": "d414e1e6487b119b",
+   "source": "academictransfer",
+   "source_name": "AcademicTransfer（荷蘭各大學，含 TU Delft）",
+   "university": "Wageningen University & Research",
+   "country": "NL",
+   "title": "PhD in novel prokaryotic immune system",
+   "url": "https://www.academictransfer.com/en/jobs/366809/phd-in-novel-prokaryotic-immune-system/",
+   "city": "Wageningen",
+   "location": "Wageningen, NL",
+   "department": "",
+   "posted": "2026-12-24",
+   "deadline": "2027-01-18",
+   "summary": "Are you interested in developing new research techniques to address unanswered research questions? Do you get excited about evolution, mobile genetic elements, and prokaryotic immunity? And are you looking for a multidisciplinary 4-year PhD position? We are looking for a PhD to study novel prokaryotic immune system! Research in our lab focuses on prokaryotic immune systems, with a focus on Argonau",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [],
+   "page_penalties": [
+    "基因體學",
+    "材料合成"
+   ],
+   "page_fit": {
+    "mismatch": [
+     "需要實驗室生醫"
+    ]
+   },
+   "page_funding": {
+    "fee": "funded",
+    "pay": "Salary indication €3204"
+   },
+   "page_languages": [],
+   "page_supervisor": "Dr. Daan",
+   "page_kind": "job",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "TEMPORARY",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "基因體學",
+    "材料合成"
+   ],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [
+    "生命科學"
+   ],
+   "tools": [],
+   "funding": {
+    "fee": "funded",
+    "pay": "Salary indication €3204"
+   },
+   "languages": [],
+   "supervisor": "Dr. Daan",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [
+    "需要實驗室生醫"
+   ],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "荷蘭",
+   "kind": "job",
+   "rank_band": "101-200",
+   "rank_order": 3
+  },
+  {
+   "id": "a74f6314117c3444",
+   "source": "euraxess_hci",
+   "source_name": "EURAXESS（HCI 關鍵字搜尋）",
+   "university": "Institutionen för globala studier",
+   "country": "EU",
+   "title": "Doktorandplats i freds- och utvecklingsforskning med fokus på mänskliga rättigheter i åtgärder mot transnationell organiserad brottslighet",
+   "url": "https://euraxess.ec.europa.eu/jobs/489990",
+   "city": "Institutionen",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-24",
+   "deadline": "2027-02-17",
+   "summary": "Göteborgs universitet möter samhällets utmaningar med mångsidig kunskap. 58 000 studenter och 6800 medarbetare gör universitetet till en stor och inspirerande arbetsplats. Stark forskning och attraktiva utbildningar lockar forskare och studenter från hela världen.",
+   "title_guessed": false,
+   "found_via": "human-computer interaction",
+   "topic_boost": 3,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [],
+   "page_penalties": [],
+   "page_fit": {},
+   "page_funding": {},
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "job",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "query_ok": false,
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [],
+   "topic_score": 1,
+   "topics": [
+    "HCI 關鍵字搜尋（弱）"
+   ],
+   "fields": [],
+   "tools": [],
+   "funding": {},
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "跨國／歐洲",
+   "kind": "job",
+   "rank_band": "",
+   "rank_order": 99
+  },
+  {
+   "id": "3c5c38861e2c73e1",
+   "source": "euraxess_hci",
+   "source_name": "EURAXESS（HCI 關鍵字搜尋）",
+   "university": "Göteborgs universitet",
+   "country": "EU",
+   "title": "Doctoral student in Peace and Development Research with a focus on human rights in responses to transnational organized crime",
+   "url": "https://euraxess.ec.europa.eu/jobs/489992",
+   "city": "Göteborg Postal",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-24",
+   "deadline": "2027-02-17",
+   "summary": "The University of Gothenburg tackles society’s challenges with diverse knowledge. 58 000 students and 6800 employees make the university a large and inspiring place to work and study. Strong research and attractive study programmes attract researchers and students from around the world.",
+   "title_guessed": false,
+   "found_via": "human-computer interaction",
+   "topic_boost": 3,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [],
+   "page_penalties": [],
+   "page_fit": {
+    "methods": [
+     "訪談"
+    ]
+   },
+   "page_funding": {},
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "query_ok": false,
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [],
+   "topic_score": 1,
+   "topics": [
+    "HCI 關鍵字搜尋（弱）"
+   ],
+   "fields": [],
+   "tools": [],
+   "funding": {},
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 1,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "跨國／歐洲",
+   "kind": "job",
+   "rank_band": "201-500",
+   "rank_order": 4
+  },
+  {
+   "id": "d3d25ae916054736",
+   "source": "euraxess_hci",
+   "source_name": "EURAXESS（HCI 關鍵字搜尋）",
+   "university": "Luleå University Of Technology",
+   "country": "EU",
+   "title": "Doctoral student in Machine Elements",
+   "url": "https://euraxess.ec.europa.eu/jobs/489991",
+   "city": "",
+   "location": "",
+   "department": "",
+   "posted": "2026-12-24",
+   "deadline": "2027-01-31",
+   "summary": "Are you ready to take the next step in your academic journey? As a doctoral student with us, you will work closely with leading researchers in a strong, international research environment, with access to advanced laboratory equipment and solid funding opportunities.",
+   "title_guessed": false,
+   "found_via": "human-computer interaction",
+   "topic_boost": 3,
+   "page_score": 2,
+   "page_topics": [
+    "無障礙"
+   ],
+   "page_tools": [],
+   "page_penalties": [],
+   "page_fit": {},
+   "page_funding": {},
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "query_ok": false,
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [],
+   "topic_score": 3,
+   "topics": [
+    "無障礙",
+    "HCI 關鍵字搜尋（弱）"
+   ],
+   "fields": [],
+   "tools": [],
+   "funding": {},
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "跨國／歐洲",
+   "kind": "job",
+   "rank_band": "501+",
+   "rank_order": 5
+  },
+  {
+   "id": "77d0c3f1138df647",
+   "source": "jobsacuk",
+   "source_name": "jobs.ac.uk（英國）",
+   "university": "UCL",
+   "country": "United Kingdom",
+   "title": "PhD in Developing Methods to Control Gas-Phase Ion–Molecule Reactions at Low Collision Energies",
+   "url": "https://www.jobs.ac.uk/job/DUB780/phd-in-developing-methods-to-control-gas-phase-ionmolecule-reactions-at-low-collision-energies",
+   "city": "London",
+   "location": "London, United Kingdom",
+   "department": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-02-27",
+   "summary": "An experimental PhD position is available in Dr Valentina Zhelyazkova's group in the Department of Physics and Astronomy at University College London. This 4-year PhD project is fully funded by the Royal Society for students eligible for UK home fees (international students will need additional funding to cover the university fee difference, but are welcome to get in touch). Our newly established ",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [],
+   "page_penalties": [
+    "材料合成",
+    "化學分析"
+   ],
+   "page_fit": {},
+   "page_funding": {
+    "fee": "international"
+   },
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "studentship",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "Full Time,Fixed-Term/Contract",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "材料合成",
+    "化學分析"
+   ],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [],
+   "tools": [],
+   "funding": {
+    "fee": "international"
+   },
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "英國",
+   "kind": "studentship",
+   "rank_band": "1-10",
+   "rank_order": 0
+  },
+  {
+   "id": "b8c7fea0bdfb8b10",
+   "source": "jobsacuk_hci",
+   "source_name": "jobs.ac.uk（HCI 關鍵字搜尋）",
+   "university": "The University of Manchester",
+   "country": "United Kingdom",
+   "title": "PhD in Computational Mechanics and Data-Driven Modelling of Composite Materials",
+   "url": "https://www.jobs.ac.uk/job/DUB745/phd-in-computational-mechanics-and-data-driven-modelling-of-composite-materials",
+   "city": "Manchester",
+   "location": "Manchester, United Kingdom",
+   "department": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-06-23",
+   "summary": "Deadline: All year round Theme: Computational Mechanics This 3.5-year PhD project is fully funded; students who are eligible to pay tuition fees at the Home rate are eligible to apply. The successful candidate will receive an annual tax-fee stipend set at the UKRI rate (£21,805 for 2026/27) and tuition fees will be paid. We expect the stipend to increase each year. The start date is January 2027. ",
+   "title_guessed": false,
+   "found_via": "interaction design",
+   "topic_boost": 3,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [
+    "Python",
+    "MATLAB"
+   ],
+   "page_penalties": [
+    "化學分析"
+   ],
+   "page_fit": {
+    "methods": [
+     "程式與統計"
+    ],
+    "mismatch": [
+     "需要工程模擬"
+    ]
+   },
+   "page_funding": {
+    "fee": "international",
+    "pay": "stipend set at the UKRI rate (£21,805"
+   },
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "studentship",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "query_ok": false,
+   "employment": "Full Time,Fixed-Term/Contract",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "化學分析"
+   ],
+   "topic_score": 0,
+   "topics": [
+    "HCI 關鍵字搜尋（弱）"
+   ],
+   "fields": [
+    "材料化學"
+   ],
+   "tools": [
+    "Python",
+    "MATLAB"
+   ],
+   "funding": {
+    "fee": "international",
+    "pay": "stipend set at the UKRI rate (£21,805"
+   },
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [
+    "需要工程模擬"
+   ],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "英國",
+   "kind": "studentship",
+   "rank_band": "51-100",
+   "rank_order": 2
+  },
+  {
+   "id": "6589c406564d8ad4",
+   "source": "jobsacuk",
+   "source_name": "jobs.ac.uk（英國）",
+   "university": "University of Birmingham",
+   "country": "United Kingdom",
+   "title": "PhD Studentship: University of Birmingham-Dyson PhD Studentship Surface Vibration Effects on Boiling Heat Transfer",
+   "url": "https://www.jobs.ac.uk/job/DUB784/phd-studentship-university-of-birmingham-dyson-phd-studentship-surface-vibration-effects-on-boiling-heat-transfer",
+   "city": "Birmingham",
+   "location": "Birmingham, United Kingdom",
+   "department": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-07-01",
+   "summary": "Boiling is one of the most effective ways to remove heat and is widely used in cooling and thermal management systems. During boiling, vapour bubbles form, grow and leave the heated surface, allowing fresh liquid to take their place. Understanding and controlling this process is important for improving heat transfer and preventing overheating. This PhD project, in collaboration with Dyson, will in",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 2,
+   "page_topics": [
+    "無障礙"
+   ],
+   "page_tools": [],
+   "page_penalties": [
+    "能源工程"
+   ],
+   "page_fit": {},
+   "page_funding": {},
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "studentship",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "Full Time,Fixed-Term/Contract",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "能源工程"
+   ],
+   "topic_score": 0,
+   "topics": [
+    "無障礙"
+   ],
+   "fields": [
+    "經濟商管"
+   ],
+   "tools": [],
+   "funding": {},
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "英國",
+   "kind": "studentship",
+   "rank_band": "51-100",
+   "rank_order": 2
+  },
+  {
+   "id": "86c03a54d29291a2",
+   "source": "jobsacuk",
+   "source_name": "jobs.ac.uk（英國）",
+   "university": "University of Birmingham",
+   "country": "United Kingdom",
+   "title": "PhD Studentship: Synthetic Chemistry of Functional Polymers for Regulating Electrochemical Interfaces in Energy Devices",
+   "url": "https://www.jobs.ac.uk/job/DUB806/phd-studentship-synthetic-chemistry-of-functional-polymers-for-regulating-electrochemical-interfaces-in-energy-devices",
+   "city": "Birmingham",
+   "location": "Birmingham, United Kingdom",
+   "department": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-03-20",
+   "summary": "Electrochemical technologies, including batteries, fuel cells, water electrolysers, play an increasingly important role in the transition towards a sustainable energy future. The performance and durability of these technologies critically depend on the properties of polymer electrolye membranes and ionomer binders in electrodes, particularly their ability to regulate ion, electron, water and gas t",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 2,
+   "page_topics": [
+    "無障礙"
+   ],
+   "page_tools": [],
+   "page_penalties": [
+    "材料合成",
+    "能源工程",
+    "農業生態"
+   ],
+   "page_fit": {},
+   "page_funding": {
+    "fee": "international",
+    "pay": "€2.7"
+   },
+   "page_languages": [],
+   "page_supervisor": "Prof Qilei Song",
+   "page_kind": "studentship",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "Full Time,Fixed-Term/Contract",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "材料合成",
+    "能源工程",
+    "農業生態"
+   ],
+   "topic_score": 0,
+   "topics": [
+    "無障礙"
+   ],
+   "fields": [
+    "能源",
+    "材料化學",
+    "氣候環境"
+   ],
+   "tools": [],
+   "funding": {
+    "fee": "international",
+    "pay": "€2.7"
+   },
+   "languages": [],
+   "supervisor": "Prof Qilei Song",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "英國",
+   "kind": "studentship",
+   "rank_band": "51-100",
+   "rank_order": 2
+  },
+  {
+   "id": "28b0ad45b3a39f2a",
+   "source": "jobsacuk",
+   "source_name": "jobs.ac.uk（英國）",
+   "university": "University of Birmingham",
+   "country": "United Kingdom",
+   "title": "PhD Studentship: Synthesis of Ion-Selective Polymer Membranes for Redox Flow Batteries and Energy Storage",
+   "url": "https://www.jobs.ac.uk/job/DUB793/phd-studentship-synthesis-of-ion-selective-polymer-membranes-for-redox-flow-batteries-and-energy-storage",
+   "city": "Birmingham",
+   "location": "Birmingham, United Kingdom",
+   "department": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-03-20",
+   "summary": "Redox flow batteries are promising technologies for large-scale, long-duration energy storage, enabling the widespread integration of renewable energy sources such as wind and solar power. However, the development of high-performance, durable and cost-effective ion-selective membranes remains a major challenge for their commercial deployment. Our research team has pioneered the development of micr",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [],
+   "page_penalties": [
+    "材料合成",
+    "農業生態",
+    "化學分析"
+   ],
+   "page_fit": {},
+   "page_funding": {
+    "fee": "international",
+    "pay": "€2.7"
+   },
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "studentship",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "Full Time,Fixed-Term/Contract",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "材料合成",
+    "農業生態",
+    "化學分析"
+   ],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [
+    "能源",
+    "材料化學"
+   ],
+   "tools": [],
+   "funding": {
+    "fee": "international",
+    "pay": "€2.7"
+   },
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "英國",
+   "kind": "studentship",
+   "rank_band": "51-100",
+   "rank_order": 2
+  },
+  {
+   "id": "637ec52e0d620087",
+   "source": "jobsacuk",
+   "source_name": "jobs.ac.uk（英國）",
+   "university": "University of Birmingham",
+   "country": "United Kingdom",
+   "title": "PhD Studentship: Molecular Modelling and AI-Guided Design of Ion-Conducting Polymers",
+   "url": "https://www.jobs.ac.uk/job/DUB802/phd-studentship-molecular-modelling-and-ai-guided-design-of-ion-conducting-polymers",
+   "city": "Birmingham",
+   "location": "Birmingham, United Kingdom",
+   "department": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-03-20",
+   "summary": "Ion-conducting polymers and membranes are essential components of emerging electrochemical technologies for energy conversion, energy storage and sustainable separation. However, the rational design of polymer membranes with simultaneously high ionic conductivity, ion selectivity and chemical stability remains a major scientific challenge. This project aims to develop a fundamental understanding o",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 2,
+   "page_topics": [
+    "無障礙"
+   ],
+   "page_tools": [],
+   "page_penalties": [
+    "材料合成",
+    "能源工程",
+    "農業生態"
+   ],
+   "page_fit": {},
+   "page_funding": {
+    "fee": "international"
+   },
+   "page_languages": [],
+   "page_supervisor": "Prof Qilei Song",
+   "page_kind": "studentship",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "Full Time,Fixed-Term/Contract",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "材料合成",
+    "能源工程",
+    "農業生態"
+   ],
+   "topic_score": 0,
+   "topics": [
+    "無障礙"
+   ],
+   "fields": [
+    "能源",
+    "材料化學",
+    "氣候環境"
+   ],
+   "tools": [],
+   "funding": {
+    "fee": "international"
+   },
+   "languages": [],
+   "supervisor": "Prof Qilei Song",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "英國",
+   "kind": "studentship",
+   "rank_band": "51-100",
+   "rank_order": 2
+  },
+  {
+   "id": "2ac3c9b25b8ca78e",
+   "source": "jobsacuk",
+   "source_name": "jobs.ac.uk（英國）",
+   "university": "University of Birmingham",
+   "country": "United Kingdom",
+   "title": "PhD Studentship: Ion-Selective Membranes and Electrochemical Technologies for Lithium Extraction and Battery Recycling",
+   "url": "https://www.jobs.ac.uk/job/DUB796/phd-studentship-ion-selective-membranes-and-electrochemical-technologies-for-lithium-extraction-and-battery-recycling",
+   "city": "Birmingham",
+   "location": "Birmingham, United Kingdom",
+   "department": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-03-20",
+   "summary": "The rapid growth of electric vehicles and renewable energy storage has created unprecedented demand for lithium and other critical minerals. Developing sustainable technologies for lithium extraction from natural resources and the recovery of valuable metals from spent lithium-ion batteries is essential to securing critical mineral supply chains and establishing a circular battery economy. Our res",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 2,
+   "page_topics": [
+    "無障礙"
+   ],
+   "page_tools": [],
+   "page_penalties": [
+    "材料合成",
+    "能源工程",
+    "化學分析"
+   ],
+   "page_fit": {},
+   "page_funding": {
+    "fee": "international",
+    "pay": "€2.7"
+   },
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "studentship",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "Full Time,Fixed-Term/Contract",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "材料合成",
+    "能源工程",
+    "化學分析"
+   ],
+   "topic_score": 0,
+   "topics": [
+    "無障礙"
+   ],
+   "fields": [
+    "能源",
+    "氣候環境",
+    "交通移動"
+   ],
+   "tools": [],
+   "funding": {
+    "fee": "international",
+    "pay": "€2.7"
+   },
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "英國",
+   "kind": "studentship",
+   "rank_band": "51-100",
+   "rank_order": 2
+  },
+  {
+   "id": "656f916dad38fb7b",
+   "source": "jobsacuk",
+   "source_name": "jobs.ac.uk（英國）",
+   "university": "University of Birmingham",
+   "country": "United Kingdom",
+   "title": "PhD Studentship: Interacting Electrons and Spin-Orbit Coupling",
+   "url": "https://www.jobs.ac.uk/job/DUB788/phd-studentship-interacting-electrons-and-spin-orbit-coupling",
+   "city": "Birmingham",
+   "location": "Birmingham, United Kingdom",
+   "department": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-02-20",
+   "summary": "Experimental condensed matter physics PhD looking into the electronic structure of quantum materials via photoemission experiments performed at international synchrotron facilities. Electrons in conventional metals and semiconductors generally behave as nearly free, without interactions. However, there exist many more materials in which the charge, spin, orbital and lattice degrees of freedom are ",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [],
+   "page_penalties": [
+    "量子元件",
+    "化學分析"
+   ],
+   "page_fit": {},
+   "page_funding": {},
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "studentship",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "Full Time,Fixed-Term/Contract",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "量子元件",
+    "化學分析"
+   ],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [
+    "材料化學",
+    "量子",
+    "光電半導體"
+   ],
+   "tools": [],
+   "funding": {},
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "英國",
+   "kind": "studentship",
+   "rank_band": "51-100",
+   "rank_order": 2
+  },
+  {
+   "id": "98abbc393525afd3",
+   "source": "jobsacuk",
+   "source_name": "jobs.ac.uk（英國）",
+   "university": "University of Birmingham",
+   "country": "United Kingdom",
+   "title": "PhD Studentship: Hydrogen Permeation and Degradation in Structural Materials for Energy Applications",
+   "url": "https://www.jobs.ac.uk/job/DUB809/phd-studentship-hydrogen-permeation-and-degradation-in-structural-materials-for-energy-applications",
+   "city": "Birmingham",
+   "location": "Birmingham, United Kingdom",
+   "department": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-02-26",
+   "summary": "As the UK drives towards its Net Zero targets, hydrogen is becoming increasingly recognised as a key enabler of a low-carbon energy system. The safe production, transport, storage and use of hydrogen (often at high pressures) will be imperative to the successful implementation of a hydrogen economy and all of these processes require vessels and pipework to safely contain hydrogen in order to avoid",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 2,
+   "page_topics": [
+    "無障礙"
+   ],
+   "page_tools": [],
+   "page_penalties": [
+    "材料合成",
+    "能源工程",
+    "化學分析"
+   ],
+   "page_fit": {},
+   "page_funding": {
+    "fee": "home",
+    "pay": "stipend at UKRI rates (current stipend: £21,805"
+   },
+   "page_languages": [],
+   "page_supervisor": "Dr Lydia Pickering",
+   "page_kind": "studentship",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "Full Time,Fixed-Term/Contract",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "材料合成",
+    "能源工程",
+    "化學分析"
+   ],
+   "topic_score": 0,
+   "topics": [
+    "無障礙"
+   ],
+   "fields": [
+    "能源",
+    "材料化學",
+    "交通移動"
+   ],
+   "tools": [],
+   "funding": {
+    "fee": "home",
+    "pay": "stipend at UKRI rates (current stipend: £21,805"
+   },
+   "languages": [],
+   "supervisor": "Dr Lydia Pickering",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [
+    "只收 home 學費身分"
+   ],
+   "fit_band": "排除",
+   "country_zh": "英國",
+   "kind": "studentship",
+   "rank_band": "51-100",
+   "rank_order": 2
+  },
+  {
+   "id": "d58c249768e339fa",
+   "source": "jobsacuk",
+   "source_name": "jobs.ac.uk（英國）",
+   "university": "University of Birmingham",
+   "country": "United Kingdom",
+   "title": "PhD Studentship: EPSRC Studentship - Planning Resilient Multi-Vector Energy Systems for Extreme Weather",
+   "url": "https://www.jobs.ac.uk/job/DUB775/phd-studentship-epsrc-studentship-planning-resilient-multi-vector-energy-systems-for-extreme-weather",
+   "city": "Birmingham",
+   "location": "Birmingham, United Kingdom",
+   "department": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-31",
+   "summary": "Project Overview During a cold spell, homes need more heat just as a local electricity network may be approaching its capacity limit. An industrial site on the same network may be running electrolysers to produce hydrogen for manufacturing processes. If the cold weather coincides with several days of low wind generation, which investments would keep homes warm and industry running? Could storing h",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [
+    "Python",
+    "MATLAB"
+   ],
+   "page_penalties": [
+    "能源工程"
+   ],
+   "page_fit": {
+    "core": [
+     "打斷與注意力"
+    ],
+    "methods": [
+     "程式與統計"
+    ]
+   },
+   "page_funding": {},
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "studentship",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "Full Time,Fixed-Term/Contract",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "能源工程"
+   ],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [
+    "能源",
+    "製造工程"
+   ],
+   "tools": [
+    "Python",
+    "MATLAB"
+   ],
+   "funding": {},
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 4,
+   "fit_why": [
+    "打斷與注意力"
+   ],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "符合",
+   "country_zh": "英國",
+   "kind": "studentship",
+   "rank_band": "51-100",
+   "rank_order": 2
+  },
+  {
+   "id": "daf5b8aecb7a37fc",
+   "source": "jobsacuk",
+   "source_name": "jobs.ac.uk（英國）",
+   "university": "University of Birmingham",
+   "country": "United Kingdom",
+   "title": "PhD Studentship: EPSRC Studentship - Grid Integration of Data Centres through Flexible Computing and Cooling",
+   "url": "https://www.jobs.ac.uk/job/DUB782/phd-studentship-epsrc-studentship-grid-integration-of-data-centres-through-flexible-computing-and-cooling",
+   "city": "Birmingham",
+   "location": "Birmingham, United Kingdom",
+   "department": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-31",
+   "summary": "A data centre operator wants to expand at a site where the local electricity network has spare capacity for most of the year. On a few winter evenings, however, the additional demand would exceed the capacity of the nearest substation. Could the operator accept a temporary limit on electricity imports, complete the same amount of computing work and still meet customers’ deadlines? This PhD will in",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [
+    "Python",
+    "MATLAB"
+   ],
+   "page_penalties": [],
+   "page_fit": {
+    "methods": [
+     "程式與統計"
+    ],
+    "mismatch": [
+     "需要工程模擬"
+    ]
+   },
+   "page_funding": {},
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "studentship",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "Full Time,Fixed-Term/Contract",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [],
+   "tools": [
+    "Python",
+    "MATLAB"
+   ],
+   "funding": {},
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [
+    "需要工程模擬"
+   ],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "英國",
+   "kind": "studentship",
+   "rank_band": "51-100",
+   "rank_order": 2
+  },
+  {
+   "id": "68d2df6a353e816b",
+   "source": "jobsacuk",
+   "source_name": "jobs.ac.uk（英國）",
+   "university": "University of Birmingham",
+   "country": "United Kingdom",
+   "title": "PhD Studentship: EPSRC Studentship - Electricity Market Design for Local Flexibility and National Balancing",
+   "url": "https://www.jobs.ac.uk/job/DUB769/phd-studentship-epsrc-studentship-electricity-market-design-for-local-flexibility-and-national-balancing",
+   "city": "Birmingham",
+   "location": "Birmingham, United Kingdom",
+   "department": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-31",
+   "summary": "Imagine that an electricity supplier offers drivers a low price to charge their electric vehicles on a windy evening. Across Great Britain, extra demand could help absorb surplus wind generation. In one neighbourhood, however, hundreds of vehicles starting to charge at the same time could overload a local transformer. A distribution network operator may then have to pay drivers to delay the chargi",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [
+    "Python",
+    "MATLAB",
+    "模擬建模"
+   ],
+   "page_penalties": [],
+   "page_fit": {
+    "methods": [
+     "程式與統計"
+    ]
+   },
+   "page_funding": {},
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "studentship",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "Full Time,Fixed-Term/Contract",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [
+    "交通移動"
+   ],
+   "tools": [
+    "Python",
+    "MATLAB",
+    "模擬建模"
+   ],
+   "funding": {},
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 1,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "英國",
+   "kind": "studentship",
+   "rank_band": "51-100",
+   "rank_order": 2
+  },
+  {
+   "id": "08bce52b2b02a02f",
+   "source": "jobsacuk",
+   "source_name": "jobs.ac.uk（英國）",
+   "university": "University of Birmingham",
+   "country": "United Kingdom",
+   "title": "PhD Studentship: Developing High-Gas-Permeability Ionomers for Next-Generation Fuel Cells and Electrolysers",
+   "url": "https://www.jobs.ac.uk/job/DUB799/phd-studentship-developing-high-gas-permeability-ionomers-for-next-generation-fuel-cells-and-electrolysers",
+   "city": "Birmingham",
+   "location": "Birmingham, United Kingdom",
+   "department": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-03-20",
+   "summary": "Fuel cells and water electrolysers are essential technologies for the transition to a low-carbon energy system. However, their performance can be limited by poor gas permeability within catalyst layer ionomers. In electrolysers, hydrogen and oxygen generated at the catalyst surface must pass through the ionomer into the porous electrode structure, while in fuel cells, reactant gases must permeate ",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [],
+   "page_penalties": [
+    "材料合成",
+    "能源工程",
+    "化學分析"
+   ],
+   "page_fit": {},
+   "page_funding": {},
+   "page_languages": [],
+   "page_supervisor": "Prof Qilei Song",
+   "page_kind": "studentship",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "Full Time,Fixed-Term/Contract",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "材料合成",
+    "能源工程",
+    "化學分析"
+   ],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [
+    "能源",
+    "材料化學"
+   ],
+   "tools": [],
+   "funding": {},
+   "languages": [],
+   "supervisor": "Prof Qilei Song",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "英國",
+   "kind": "studentship",
+   "rank_band": "51-100",
+   "rank_order": 2
+  },
+  {
+   "id": "068d2526157a7b2a",
+   "source": "jobsacuk",
+   "source_name": "jobs.ac.uk（英國）",
+   "university": "University of Birmingham",
+   "country": "United Kingdom",
+   "title": "PhD Studentship: Design and Qualification of Additively Manufactured Thermal-Fluid Components",
+   "url": "https://www.jobs.ac.uk/job/DUB790/phd-studentship-design-and-qualification-of-additively-manufactured-thermal-fluid-components",
+   "city": "Birmingham",
+   "location": "Birmingham, United Kingdom",
+   "department": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-02-26",
+   "summary": "Metal additive manufacturing offers opportunities to develop compact, high performance cooling and heat exchange components with complex internal flow architectures that cannot be produced using conventional manufacturing methods. However, differences between designed and manufactured geometries, including dimensional deviations and internal surface characteristics, can significantly influence hea",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [
+    "3D 列印"
+   ],
+   "page_penalties": [
+    "基礎物理"
+   ],
+   "page_fit": {
+    "mismatch": [
+     "需要工程模擬"
+    ]
+   },
+   "page_funding": {
+    "pay": "stipend of £25,000."
+   },
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "studentship",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "Full Time,Fixed-Term/Contract",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "基礎物理"
+   ],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [
+    "建築城市",
+    "製造工程"
+   ],
+   "tools": [
+    "3D 列印"
+   ],
+   "funding": {
+    "pay": "stipend of £25,000."
+   },
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [
+    "需要工程模擬"
+   ],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "英國",
+   "kind": "studentship",
+   "rank_band": "51-100",
+   "rank_order": 2
+  },
+  {
+   "id": "b69ae7b2b3c0addc",
+   "source": "jobsacuk",
+   "source_name": "jobs.ac.uk（英國）",
+   "university": "UCL",
+   "country": "United Kingdom",
+   "title": "Chellaram PhD Studentship: Urbanisation, food systems and nutrition – the impact, mechanisms and economics of community-led urban food production",
+   "url": "https://www.jobs.ac.uk/job/DUB761/chellaram-phd-studentship-urbanisation-food-systems-and-nutrition-the-impact-mechanisms-and-economics-of-community-led-urban-food-production",
+   "city": "London",
+   "location": "London, United Kingdom",
+   "department": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-12",
+   "summary": "About us Become a Chellaram Scholar . The Chellaram Foundation funds this 4-year full-time PhD studentship at the UCL Institute for Global Health , within the Chellaram NOURISH Programme. Rapid urbanisation is reshaping how low-income households obtain food, yet the evidence on effective responses remains thin. You will generate rigorous evidence on whether, how and at what cost community-led urba",
+   "title_guessed": false,
+   "found_via": "",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [
+    "Python",
+    "SPSS/Stata",
+    "田野／民族誌",
+    "RCT",
+    "混合方法"
+   ],
+   "page_penalties": [
+    "農業生態"
+   ],
+   "page_fit": {
+    "near": [
+     "身心健康"
+    ],
+    "methods": [
+     "混合方法",
+     "程式與統計"
+    ]
+   },
+   "page_funding": {
+    "pay": "stipend of £23,805"
+   },
+   "page_languages": [],
+   "page_supervisor": "Professor Jolene Skordis",
+   "page_kind": "studentship",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "employment": "Full Time,Fixed-Term/Contract",
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [
+    "農業生態"
+   ],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [
+    "經濟商管",
+    "建築城市"
+   ],
+   "tools": [
+    "Python",
+    "SPSS/Stata",
+    "田野／民族誌",
+    "RCT",
+    "混合方法"
+   ],
+   "funding": {
+    "pay": "stipend of £23,805"
+   },
+   "languages": [],
+   "supervisor": "Professor Jolene Skordis",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [
+    "身心健康"
+   ],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "英國",
+   "kind": "studentship",
+   "rank_band": "1-10",
+   "rank_order": 0
+  },
+  {
+   "id": "8f2bc15810f4919a",
+   "source": "tudelft",
+   "source_name": "TU Delft（官方職缺網）",
+   "university": "",
+   "country": "NL",
+   "title": "PhD Position Experimental Sensing of Eigenstresses in Reinforced Concrete",
+   "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Experimental-Sensing-of-Eigenstresses-in-Reinforced-Concrete-2628-CD/1380916957/",
+   "city": "Delft",
+   "location": "",
+   "department": "",
+   "posted": "",
+   "deadline": "",
+   "summary": "Delft PhD Position Experimental Sensing of Eigenstresses in Reinforced Concrete, 2628 CD",
+   "title_guessed": false,
+   "found_via": "PhD",
+   "topic_boost": 0,
+   "page_score": 0,
+   "page_topics": [],
+   "page_tools": [],
+   "page_penalties": [],
+   "page_fit": {},
+   "page_funding": {
+    "pay": "€3204"
+   },
+   "page_languages": [],
+   "page_supervisor": "",
+   "page_kind": "job",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "query_ok": true,
+   "enrich_attempts": 1,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "status": "open",
+   "penalties": [],
+   "topic_score": 0,
+   "topics": [],
+   "fields": [],
+   "tools": [],
+   "funding": {
+    "pay": "€3204"
+   },
+   "languages": [],
+   "supervisor": "",
+   "expired": false,
+   "fit_score": 0,
+   "fit_why": [],
+   "fit_gap": [],
+   "fit_block": [],
+   "fit_band": "弱相關",
+   "country_zh": "荷蘭",
+   "kind": "job",
+   "rank_band": "11-50",
+   "rank_order": 1
+  },
+  {
    "id": "a12812a94771c51d",
    "source": "euraxess_hci",
    "source_name": "EURAXESS（HCI 關鍵字搜尋）",
@@ -421,7 +2068,7 @@
    "enrich_attempts": 1,
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "基因體學",
     "藥學腫瘤"
@@ -491,7 +2138,7 @@
    "enrich_attempts": 1,
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "化學分析"
    ],
@@ -521,8 +2168,8 @@
   },
   {
    "id": "e118c0e916d2b5f1",
-   "source": "jobsacuk",
-   "source_name": "jobs.ac.uk（英國）",
+   "source": "jobsacuk_hci",
+   "source_name": "jobs.ac.uk（HCI 關鍵字搜尋）",
    "university": "Lancaster University",
    "country": "United Kingdom",
    "title": "PhD Studentship: Psychology",
@@ -534,39 +2181,36 @@
    "deadline": "2027-01-11",
    "summary": "Department for the Project: Psychology Closing Date for applicants: 11 January 2027 @ 12:00 Interview date: 15 January 2027 Funding: Funded PhD Project (UK Nationals only) Project Overview Applications are invited for an industry funded 3.5 year PhD studentship based in the Department of Psychology, Lancaster University. The studentship will be supervised by Professor Paul Taylor and Professor Sta",
    "title_guessed": false,
-   "found_via": "",
-   "topic_boost": 0,
+   "found_via": "human factors",
+   "topic_boost": 3,
+   "enrich_attempts": 1,
    "page_score": 4,
    "page_topics": [
     "穿戴式",
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
+   "score_version": 17,
+   "country_zh": "英國",
+   "page_funding": {
+    "fee": "funded",
+    "pay": "£21,805"
+   },
+   "page_supervisor": "Professor Paul Taylor",
+   "page_kind": "studentship",
    "page_fit": {
     "methods": [
      "訪談"
     ]
    },
-   "page_funding": {
-    "fee": "funded",
-    "pay": "£21,805"
-   },
-   "page_languages": [],
-   "page_supervisor": "Professor Paul Taylor",
-   "page_kind": "studentship",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "employment": "Full Time,Fixed-Term/Contract",
-   "enrich_attempts": 1,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
-   "topic_score": 4,
+   "topic_score": 5,
    "topics": [
     "穿戴式",
-    "無障礙"
+    "無障礙",
+    "HCI 關鍵字搜尋（弱）"
    ],
    "fields": [
     "社會心理"
@@ -584,7 +2228,6 @@
    "fit_gap": [],
    "fit_block": [],
    "fit_band": "弱相關",
-   "country_zh": "英國",
    "kind": "studentship",
    "rank_band": "",
    "rank_order": 99
@@ -631,7 +2274,7 @@
    "enrich_attempts": 1,
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 0,
    "topics": [],
@@ -702,7 +2345,7 @@
    "enrich_attempts": 1,
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -775,7 +2418,7 @@
    "enrich_attempts": 1,
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 0,
    "topics": [],
@@ -815,26 +2458,17 @@
    "title_guessed": false,
    "found_via": "interaction design",
    "topic_boost": 3,
-   "page_score": 0,
-   "page_topics": [],
-   "page_tools": [],
+   "enrich_attempts": 1,
+   "score_version": 17,
+   "country_zh": "英國",
    "page_penalties": [
     "資安底層",
     "量子元件",
     "能源工程"
    ],
-   "page_fit": {},
-   "page_funding": {},
-   "page_languages": [],
-   "page_supervisor": "",
    "page_kind": "studentship",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "query_ok": false,
-   "employment": "Full Time,Fixed-Term/Contract",
-   "enrich_attempts": 1,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "資安底層",
@@ -858,70 +2492,9 @@
    "fit_gap": [],
    "fit_block": [],
    "fit_band": "弱相關",
-   "country_zh": "英國",
    "kind": "studentship",
    "rank_band": "",
    "rank_order": 99
-  },
-  {
-   "id": "559b8b665b6ce038",
-   "source": "uu",
-   "source_name": "Uppsala universitet",
-   "university": "",
-   "country": "SE",
-   "title": "PhD student with specialization in chemistry in polymer-based solid-state batteries",
-   "url": "https://uu.varbi.com/en/what:job/jobID:1005451/",
-   "city": "Uppsala",
-   "location": "",
-   "department": "",
-   "posted": "",
-   "deadline": "2027-01-12",
-   "summary": "The Department of Chemistry - Ångström Laboratory conducts research and education in the chemistry field. The department has more than 270 employees and has a turnover of 300 million SEK. At the dep",
-   "title_guessed": false,
-   "found_via": "",
-   "topic_boost": 0,
-   "page_score": 2,
-   "page_topics": [
-    "無障礙"
-   ],
-   "page_tools": [],
-   "page_penalties": [
-    "化學分析"
-   ],
-   "page_fit": {},
-   "page_funding": {},
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 1,
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "status": "open",
-   "penalties": [
-    "化學分析"
-   ],
-   "topic_score": 0,
-   "topics": [],
-   "fields": [
-    "材料化學",
-    "教育"
-   ],
-   "tools": [],
-   "funding": {},
-   "languages": [],
-   "supervisor": "",
-   "expired": false,
-   "fit_score": 0,
-   "fit_why": [],
-   "fit_gap": [],
-   "fit_block": [],
-   "fit_band": "弱相關",
-   "country_zh": "瑞典",
-   "kind": "job",
-   "rank_band": "101-200",
-   "rank_order": 3
   },
   {
    "id": "77551c82fac98101",
@@ -960,7 +2533,7 @@
    "enrich_attempts": 1,
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 0,
    "topics": [],
@@ -1016,7 +2589,7 @@
    "enrich_attempts": 1,
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 0,
    "topics": [],
@@ -1068,9 +2641,10 @@
    "page_kind": "job",
    "postdoc_suspect": false,
    "score_version": 17,
-   "enrich_attempts": 1,
+   "enrich_attempts": 2,
+   "country_zh": "瑞典",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -1088,7 +2662,6 @@
    "fit_gap": [],
    "fit_block": [],
    "fit_band": "弱相關",
-   "country_zh": "瑞典",
    "kind": "job",
    "rank_band": "201-500",
    "rank_order": 4
@@ -1110,27 +2683,21 @@
    "title_guessed": false,
    "found_via": "virtual reality",
    "topic_boost": 3,
+   "enrich_attempts": 1,
    "page_score": 2,
    "page_topics": [
     "VR XR AR"
    ],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {},
+   "query_ok": true,
+   "score_version": 17,
+   "country_zh": "荷蘭",
    "page_funding": {
     "pay": "bruto maandsalaris tussen de € 3.217,"
    },
-   "page_languages": [],
-   "page_supervisor": "",
    "page_kind": "job",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "query_ok": true,
-   "employment": "FULL_TIME",
-   "enrich_attempts": 1,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 5,
    "topics": [
@@ -1150,7 +2717,6 @@
    "fit_gap": [],
    "fit_block": [],
    "fit_band": "弱相關",
-   "country_zh": "荷蘭",
    "kind": "job",
    "rank_band": "201-500",
    "rank_order": 4
@@ -1363,7 +2929,7 @@
    "id": "1069094a77c6be73",
    "source": "glasgow",
    "source_name": "University of Glasgow",
-   "university": "University of Glasgow",
+   "university": "",
    "country": "GB",
    "title": "Marie Curie Doctoral Network Researcher - Labour Relations for Just Transitions in the EU(DC 2)",
    "url": "https://www.jobs.gla.ac.uk/job/marie-curie-doctoral-network-researcher-labour-relations-for-just-transitions-in-the-eu-dc-2-6122485",
@@ -1376,27 +2942,11 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
-   "page_score": 0,
-   "page_topics": [],
-   "page_tools": [],
-   "page_penalties": [],
-   "page_fit": {
-    "methods": [
-     "訪談"
-    ]
-   },
-   "page_funding": {
-    "pay": "Salary £45,000"
-   },
-   "page_languages": [],
-   "page_supervisor": "Dr Vera Pavlou",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 2,
+   "notes": "詳細頁抓取失敗：HTTP 202",
+   "enrich_attempts": 3,
    "country_zh": "英國",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -1405,13 +2955,11 @@
     "法律政策"
    ],
    "tools": [],
-   "funding": {
-    "pay": "Salary £45,000"
-   },
+   "funding": {},
    "languages": [],
-   "supervisor": "Dr Vera Pavlou",
+   "supervisor": "",
    "expired": false,
-   "fit_score": 1,
+   "fit_score": 0,
    "fit_why": [],
    "fit_gap": [],
    "fit_block": [],
@@ -1511,15 +3059,20 @@
    "title_guessed": false,
    "found_via": "conversational agent",
    "topic_boost": 3,
-   "page_score": 0,
-   "page_topics": [],
+   "enrich_attempts": 1,
+   "score_version": 17,
    "page_tools": [
     "MATLAB",
     "原型製作"
    ],
+   "country_zh": "荷蘭",
    "page_penalties": [
     "能源工程"
    ],
+   "page_funding": {
+    "pay": "Salary indication €3204"
+   },
+   "page_kind": "job",
    "page_fit": {
     "near": [
      "身心健康"
@@ -1531,20 +3084,9 @@
      "需要工程模擬"
     ]
    },
-   "page_funding": {
-    "pay": "Salary indication €3204"
-   },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "job",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "query_ok": false,
-   "employment": "TEMPORARY",
-   "enrich_attempts": 1,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [
     "能源工程"
    ],
@@ -1575,7 +3117,6 @@
    ],
    "fit_block": [],
    "fit_band": "弱相關",
-   "country_zh": "荷蘭",
    "kind": "job",
    "rank_band": "101-200",
    "rank_order": 3
@@ -1613,10 +3154,10 @@
    "page_kind": "",
    "postdoc_suspect": false,
    "score_version": 17,
-   "enrich_attempts": 2,
+   "enrich_attempts": 3,
    "country_zh": "瑞典",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "量子元件",
@@ -1643,77 +3184,6 @@
    "kind": "job",
    "rank_band": "51-100",
    "rank_order": 2
-  },
-  {
-   "id": "b1ec42a137dc8fd6",
-   "source": "uu",
-   "source_name": "Uppsala universitet",
-   "university": "",
-   "country": "SE",
-   "title": "PhD student in Industrial Engineering and Management focusing on demand flexibility and resilience in the energy system",
-   "url": "https://uu.varbi.com/en/what:job/jobID:1004969/",
-   "city": "Uppsala",
-   "location": "",
-   "department": "",
-   "posted": "",
-   "deadline": "2027-01-19",
-   "summary": "The Department of Civil and Industrial Engineering consists of three divisions: Quality Science, Industrial Engineering and Management, and Civil Engineering and Built Environment. The department has",
-   "title_guessed": false,
-   "found_via": "",
-   "topic_boost": 0,
-   "page_score": 0,
-   "page_topics": [],
-   "page_tools": [
-    "焦點團體"
-   ],
-   "page_penalties": [],
-   "page_fit": {
-    "methods": [
-     "訪談",
-     "問卷",
-     "程式與統計"
-    ]
-   },
-   "page_funding": {},
-   "page_languages": [
-    "瑞典文（必要）"
-   ],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 2,
-   "country_zh": "瑞典",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
-   "status": "open",
-   "penalties": [],
-   "topic_score": 0,
-   "topics": [],
-   "fields": [
-    "能源",
-    "經濟商管",
-    "建築城市"
-   ],
-   "tools": [
-    "焦點團體"
-   ],
-   "funding": {},
-   "languages": [
-    "瑞典文（必要）"
-   ],
-   "supervisor": "",
-   "expired": false,
-   "fit_score": 1,
-   "fit_why": [],
-   "fit_gap": [],
-   "fit_block": [
-    "要會瑞典文"
-   ],
-   "fit_band": "排除",
-   "kind": "job",
-   "rank_band": "101-200",
-   "rank_order": 3
   },
   {
    "id": "31b65590aa327d06",
@@ -1745,10 +3215,10 @@
    "page_kind": "",
    "postdoc_suspect": false,
    "score_version": 17,
-   "enrich_attempts": 2,
+   "enrich_attempts": 3,
    "country_zh": "瑞典",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -1843,26 +3313,33 @@
    "title_guessed": false,
    "found_via": "accessibility",
    "topic_boost": 3,
-   "enrich_attempts": 1,
-   "score_version": 17,
+   "page_score": 0,
+   "page_topics": [],
    "page_tools": [
     "工作坊",
     "田野／民族誌"
    ],
-   "country_zh": "荷蘭",
-   "page_funding": {
-    "pay": "Salary indication €3204"
-   },
-   "page_supervisor": "Dr Alfio Alessandro Chiarenza",
-   "page_kind": "job",
+   "page_penalties": [],
    "page_fit": {
     "methods": [
      "程式與統計"
     ]
    },
+   "page_funding": {
+    "pay": "Salary indication €3204"
+   },
+   "page_languages": [],
+   "page_supervisor": "Dr Alfio Alessandro Chiarenza",
+   "page_kind": "job",
+   "postdoc_suspect": false,
+   "score_version": 17,
+   "query_ok": false,
+   "employment": "TEMPORARY",
+   "enrich_attempts": 2,
+   "country_zh": "荷蘭",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -2198,26 +3675,19 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
+   "score_version": 17,
+   "country_zh": "瑞典",
    "page_penalties": [
     "材料合成",
     "化學分析"
    ],
-   "page_fit": {},
-   "page_funding": {},
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成",
@@ -2260,35 +3730,31 @@
    "title_guessed": false,
    "found_via": "PhD",
    "topic_boost": 0,
-   "page_score": 0,
-   "page_topics": [],
+   "enrich_attempts": 3,
+   "query_ok": true,
+   "score_version": 17,
    "page_tools": [
     "實驗室實驗"
    ],
+   "country_zh": "荷蘭",
    "page_penalties": [
     "化學分析"
    ],
-   "page_fit": {
-    "methods": [
-     "訪談",
-     "實驗設計"
-    ]
-   },
    "page_funding": {
     "pay": "€3059"
    },
    "page_languages": [
     "荷蘭文（加分）"
    ],
-   "page_supervisor": "",
    "page_kind": "job",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "query_ok": true,
-   "enrich_attempts": 3,
-   "country_zh": "荷蘭",
+   "page_fit": {
+    "methods": [
+     "訪談",
+     "實驗設計"
+    ]
+   },
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "化學分析"
@@ -2333,29 +3799,24 @@
    "title_guessed": false,
    "found_via": "",
    "topic_boost": 0,
+   "enrich_attempts": 3,
    "page_score": 2,
    "page_topics": [
     "無障礙"
    ],
-   "page_tools": [],
-   "page_penalties": [],
+   "score_version": 17,
+   "country_zh": "瑞典",
+   "page_funding": {
+    "pay": "2229366, sek"
+   },
+   "page_kind": "studentship",
    "page_fit": {
     "methods": [
      "訪談"
     ]
    },
-   "page_funding": {
-    "pay": "2229366, sek"
-   },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "studentship",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "enrich_attempts": 3,
-   "country_zh": "瑞典",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -2711,8 +4172,8 @@
     ]
    },
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 5,
    "topics": [
@@ -2855,7 +4316,7 @@
     ]
    },
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 3,
@@ -2898,33 +4359,25 @@
    "title_guessed": false,
    "found_via": "interaction design",
    "topic_boost": 3,
-   "page_score": 0,
-   "page_topics": [],
+   "enrich_attempts": 3,
+   "score_version": 17,
    "page_tools": [
     "訪談",
     "模擬建模"
    ],
-   "page_penalties": [],
+   "country_zh": "英國",
+   "page_funding": {
+    "fee": "funded",
+    "pay": "£21,805"
+   },
+   "page_kind": "studentship",
    "page_fit": {
     "methods": [
      "訪談"
     ]
    },
-   "page_funding": {
-    "fee": "funded",
-    "pay": "£21,805"
-   },
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "studentship",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "query_ok": false,
-   "employment": "Full Time,Fixed-Term/Contract",
-   "enrich_attempts": 3,
-   "country_zh": "英國",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -3049,7 +4502,7 @@
     ]
    },
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -3117,7 +4570,7 @@
     ]
    },
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 2,
@@ -3190,7 +4643,7 @@
     ]
    },
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 2,
@@ -3242,7 +4695,7 @@
    "country_zh": "瑞典",
    "page_kind": "job",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -3917,7 +5370,7 @@
    },
    "page_supervisor": "Professor Javier Solana",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -4281,8 +5734,8 @@
     ]
    },
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 13,
    "topics": [
@@ -4473,7 +5926,7 @@
    ],
    "country_zh": "瑞典",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -4529,7 +5982,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -4591,7 +6044,7 @@
     ]
    },
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -4658,7 +6111,7 @@
     ]
    },
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -4740,7 +6193,7 @@
     ]
    },
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 10,
@@ -4817,7 +6270,7 @@
     ]
    },
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -4871,7 +6324,7 @@
    "page_supervisor": "Tina Nane",
    "page_kind": "job",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -4996,7 +6449,7 @@
    },
    "page_kind": "job",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "農業生態",
@@ -5068,7 +6521,7 @@
     ]
    },
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 2,
@@ -5134,7 +6587,7 @@
     ]
    },
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -5193,7 +6646,7 @@
     ]
    },
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "資安底層"
@@ -5255,7 +6708,7 @@
     ]
    },
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -5530,8 +6983,8 @@
     ]
    },
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [
     "基因體學",
     "化學分析",
@@ -6052,7 +7505,7 @@
    ],
    "postdoc_suspect": true,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "能源工程"
@@ -6107,7 +7560,7 @@
     "pay": "0770457900, sek"
    },
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -6155,7 +7608,7 @@
    "country_zh": "瑞典",
    "page_kind": "job",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -6216,7 +7669,7 @@
     ]
    },
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "農業生態",
@@ -6412,7 +7865,7 @@
     ]
    },
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "藥學腫瘤",
@@ -6475,7 +7928,7 @@
    },
    "page_kind": "job",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "能源工程",
@@ -6535,7 +7988,7 @@
     ]
    },
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -6593,7 +8046,7 @@
    },
    "page_kind": "job",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -6650,7 +8103,7 @@
     ]
    },
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 2,
@@ -6704,7 +8157,7 @@
    },
    "page_kind": "job",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -6762,7 +8215,7 @@
     ]
    },
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成",
@@ -6821,7 +8274,7 @@
     ]
    },
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -6881,8 +8334,8 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 5,
    "topics": [
@@ -6950,8 +8403,8 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 7,
    "topics": [
@@ -7098,7 +8551,7 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 3,
@@ -7571,8 +9024,8 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 0,
    "topics": [],
@@ -7927,8 +9380,8 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [
     "農業生態"
    ],
@@ -8051,8 +9504,8 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -8245,8 +9698,8 @@
    },
    "page_supervisor": "Dr. Ioannis Kampourakis",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -8301,8 +9754,8 @@
    },
    "page_supervisor": "Prof. Dr Leonie Reins",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -8444,8 +9897,8 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [
     "藥學腫瘤"
    ],
@@ -8592,8 +10045,8 @@
    },
    "page_kind": "job",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 5,
    "topics": [
@@ -8799,8 +10252,8 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -8861,8 +10314,8 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -8917,7 +10370,7 @@
    "country_zh": "瑞典",
    "page_kind": "job",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -8972,7 +10425,7 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "能源工程"
@@ -9031,7 +10484,7 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "資安底層",
@@ -9088,7 +10541,7 @@
     "基礎物理"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基礎物理"
@@ -9145,7 +10598,7 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -9199,7 +10652,7 @@
    ],
    "page_kind": "job",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -9257,7 +10710,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "化學分析"
@@ -9320,7 +10773,7 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -9381,7 +10834,7 @@
    "page_supervisor": "Professor Niklas Hedin",
    "page_kind": "studentship",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "化學分析"
@@ -9439,7 +10892,7 @@
     "pay": "0770457900, sek"
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成",
@@ -9500,7 +10953,7 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -9566,7 +11019,7 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -9624,7 +11077,7 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -9678,7 +11131,7 @@
     "pay": "0770457900, sek"
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -9739,7 +11192,7 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -9797,7 +11250,7 @@
     "pay": "0770457900, sek"
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -9851,7 +11304,7 @@
     "pay": "0770457900, sek"
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -9905,7 +11358,7 @@
     "pay": "0770457900, sek"
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -9966,7 +11419,7 @@
    ],
    "page_supervisor": "Prof. Anneli Kruve",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "化學分析"
@@ -10021,7 +11474,7 @@
    "score_version": 17,
    "country_zh": "瑞典",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -10074,7 +11527,7 @@
    ],
    "page_kind": "studentship",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成",
@@ -10130,7 +11583,7 @@
     "化學分析"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成",
@@ -10184,7 +11637,7 @@
     "藥學腫瘤"
    ],
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "藥學腫瘤"
@@ -10241,7 +11694,7 @@
    "page_supervisor": "Dr. Milos Cvetkovic",
    "page_kind": "job",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "能源工程"
@@ -10290,7 +11743,7 @@
    "country_zh": "瑞典",
    "page_kind": "job",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -10332,7 +11785,7 @@
    "country_zh": "瑞典",
    "page_kind": "job",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -10378,7 +11831,7 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -10430,7 +11883,7 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -10485,7 +11938,7 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -10542,7 +11995,7 @@
     ]
    },
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -11280,8 +12733,8 @@
     ]
    },
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -11617,7 +13070,7 @@
    "country_zh": "瑞典",
    "page_kind": "studentship",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -11668,7 +13121,7 @@
     "化學分析"
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "能源工程",
@@ -11729,7 +13182,7 @@
     ]
    },
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -11794,7 +13247,7 @@
     ]
    },
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "藥學腫瘤"
@@ -11845,7 +13298,7 @@
    ],
    "page_kind": "studentship",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成",
@@ -11953,7 +13406,7 @@
    "country_zh": "瑞典",
    "page_kind": "job",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -12000,7 +13453,7 @@
    ],
    "page_kind": "job",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -12113,7 +13566,7 @@
     "化學分析"
    ],
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "能源工程",
@@ -12747,8 +14200,8 @@
     ]
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -13492,8 +14945,8 @@
    "page_kind": "job",
    "postdoc_suspect": true,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -13619,7 +15072,7 @@
     ]
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -13674,7 +15127,7 @@
    ],
    "country_zh": "瑞典",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -13733,7 +15186,7 @@
     ]
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -13793,7 +15246,7 @@
     "pay": "0770457900, sek"
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -13857,7 +15310,7 @@
     ]
    },
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 2,
@@ -14012,8 +15465,8 @@
     ]
    },
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 5,
    "topics": [
@@ -14083,8 +15536,8 @@
     ]
    },
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 7,
    "topics": [
@@ -15001,7 +16454,7 @@
     "化學分析"
    ],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成",
@@ -15063,7 +16516,7 @@
     ]
    },
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -15134,7 +16587,7 @@
     ]
    },
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "量子元件"
@@ -15200,7 +16653,7 @@
     ]
    },
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "能源工程"
@@ -15253,7 +16706,7 @@
    ],
    "page_kind": "job",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -15303,7 +16756,7 @@
     "瑞典文（加分）"
    ],
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -15361,7 +16814,7 @@
     ]
    },
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -16035,8 +17488,8 @@
     ]
    },
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -16098,8 +17551,8 @@
     ]
    },
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -16242,7 +17695,7 @@
     ]
    },
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成"
@@ -16765,7 +18218,7 @@
     ]
    },
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "能源工程"
@@ -16832,7 +18285,7 @@
     ]
    },
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -16907,7 +18360,7 @@
     ]
    },
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 2,
@@ -16967,7 +18420,7 @@
     "基因體學"
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -18027,7 +19480,7 @@
     ]
    },
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -18080,7 +19533,7 @@
    ],
    "page_kind": "job",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -18144,7 +19597,7 @@
     ]
    },
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -18209,7 +19662,7 @@
     ]
    },
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "生醫材料"
@@ -18262,7 +19715,7 @@
    ],
    "page_kind": "job",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -19009,8 +20462,8 @@
    },
    "page_kind": "job",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [
     "基因體學"
    ],
@@ -19073,8 +20526,8 @@
    ],
    "page_kind": "job",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [
     "農業生態"
    ],
@@ -19545,7 +20998,7 @@
     ]
    },
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -19604,7 +21057,7 @@
     ]
    },
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -19662,7 +21115,7 @@
     ]
    },
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成",
@@ -19718,7 +21171,7 @@
    },
    "page_kind": "job",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -19778,7 +21231,7 @@
     ]
    },
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -19846,7 +21299,7 @@
     ]
    },
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -19907,7 +21360,7 @@
     "基因體學"
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -19956,7 +21409,7 @@
    "country_zh": "瑞典",
    "page_kind": "job",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -20013,7 +21466,7 @@
     ]
    },
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -20683,8 +22136,8 @@
     ]
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [
     "基因體學"
    ],
@@ -20978,7 +22431,7 @@
     ]
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 7,
@@ -21192,7 +22645,7 @@
    },
    "page_kind": "studentship",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -21310,7 +22763,7 @@
     "pay": "0770457900, sek"
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "農業生態"
@@ -21365,7 +22818,7 @@
    ],
    "page_kind": "job",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -21424,7 +22877,7 @@
     ]
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -21474,7 +22927,7 @@
    "country_zh": "瑞典",
    "page_kind": "job",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -21529,7 +22982,7 @@
     ]
    },
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -21583,7 +23036,7 @@
    },
    "page_kind": "job",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -22599,8 +24052,8 @@
     ]
    },
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 5,
    "topics": [
@@ -23351,7 +24804,7 @@
     ]
    },
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "資安底層"
@@ -23406,7 +24859,7 @@
     ]
    },
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -23461,7 +24914,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "能源工程"
@@ -23517,7 +24970,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -23580,7 +25033,7 @@
     ]
    },
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "資安底層"
@@ -23649,7 +25102,7 @@
     ]
    },
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "化學分析"
@@ -23708,7 +25161,7 @@
     ]
    },
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -24259,8 +25712,8 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [
     "農業生態"
    ],
@@ -24377,8 +25830,8 @@
    },
    "page_kind": "job",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [
     "農業生態"
    ],
@@ -24981,8 +26434,8 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 3,
    "topics": [
@@ -25179,7 +26632,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "化學分析"
@@ -25245,7 +26698,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -25297,7 +26750,7 @@
    "country_zh": "瑞典",
    "page_kind": "job",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -25339,7 +26792,7 @@
    "country_zh": "瑞典",
    "page_kind": "job",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -25382,7 +26835,7 @@
    "page_kind": "job",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-23",
-   "status": "open",
+   "status": "closed",
    "penalties": [],
    "topic_score": 0,
    "topics": [],
@@ -25423,7 +26876,7 @@
    "country_zh": "瑞典",
    "page_kind": "job",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -25470,7 +26923,7 @@
    "country_zh": "瑞典",
    "page_kind": "job",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -25520,7 +26973,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -25574,7 +27027,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -25632,7 +27085,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基礎物理"
@@ -25687,7 +27140,7 @@
    ],
    "postdoc_suspect": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -25745,7 +27198,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "量子元件"
@@ -25808,7 +27261,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "量子元件"
@@ -25866,7 +27319,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -25922,7 +27375,7 @@
    "page_supervisor": "Kathlén Kohn",
    "postdoc_suspect": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -25993,7 +27446,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -26054,7 +27507,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -26116,7 +27569,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "資安底層"
@@ -26182,7 +27635,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基礎物理"
@@ -26240,7 +27693,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -26298,7 +27751,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -26362,7 +27815,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基礎物理"
@@ -26420,7 +27873,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -26481,7 +27934,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -26537,7 +27990,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -26599,7 +28052,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -26659,7 +28112,7 @@
    ],
    "page_kind": "job",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -26719,7 +28172,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成"
@@ -26790,7 +28243,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -26853,7 +28306,7 @@
    ],
    "page_kind": "job",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成",
@@ -26923,7 +28376,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "資安底層"
@@ -26990,7 +28443,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -27053,7 +28506,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -27118,7 +28571,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -27174,7 +28627,7 @@
     "瑞典文（必要）"
    ],
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -27238,7 +28691,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -27300,7 +28753,7 @@
     ]
    },
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -28132,7 +29585,7 @@
     ]
    },
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -28621,7 +30074,7 @@
     "pay": "2229366, sek"
    },
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -28733,7 +30186,7 @@
     ]
    },
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成",
@@ -28789,7 +30242,7 @@
     ]
    },
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成",
@@ -28847,7 +30300,7 @@
     ]
    },
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -28908,7 +30361,7 @@
     ]
    },
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成",
@@ -28963,7 +30416,7 @@
     ]
    },
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -29182,7 +30635,7 @@
     ]
    },
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 2,
@@ -29238,7 +30691,7 @@
    "score_version": 17,
    "country_zh": "瑞典",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -29757,7 +31210,7 @@
    "score_version": 17,
    "country_zh": "瑞典",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -29824,7 +31277,7 @@
     ]
    },
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基礎物理"
@@ -29889,7 +31342,7 @@
     ]
    },
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -31043,7 +32496,7 @@
    ],
    "page_kind": "job",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -31095,7 +32548,7 @@
    "page_supervisor": "Dr. Anna Geyer",
    "page_kind": "job",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -33014,7 +34467,7 @@
    "score_version": 17,
    "country_zh": "瑞典",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -33064,7 +34517,7 @@
    ],
    "page_kind": "job",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成",
@@ -33121,7 +34574,7 @@
    "page_supervisor": "Professor Ulf Nilsson",
    "page_kind": "job",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -33182,7 +34635,7 @@
     ]
    },
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "農業生態"
@@ -33237,7 +34690,7 @@
    ],
    "page_supervisor": "Prof. Derek Logan",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -34427,7 +35880,7 @@
    "score_version": 17,
    "country_zh": "瑞典",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -34546,7 +35999,7 @@
     ]
    },
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -38157,7 +39610,7 @@
     ]
    },
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成"
@@ -38220,7 +39673,7 @@
     ]
    },
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -39556,7 +41009,7 @@
     ]
    },
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 1,
@@ -41124,7 +42577,7 @@
     ]
    },
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -41233,7 +42686,7 @@
     ]
    },
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -41853,7 +43306,7 @@
     ]
    },
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "化學分析"
@@ -46193,7 +47646,7 @@
     "農業生態"
    ],
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "農業生態"
@@ -46314,7 +47767,7 @@
    ],
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-23",
-   "status": "open",
+   "status": "closed",
    "penalties": [
     "能源工程",
     "化學分析"
@@ -49944,83 +51397,6 @@
    "rank_order": 2
   },
   {
-   "id": "9bf7e414a9167a13",
-   "source": "euraxess_hci",
-   "source_name": "EURAXESS（HCI 關鍵字搜尋）",
-   "university": "Lunds universitet",
-   "country": "EU",
-   "title": "PhD position in Neurosurgery, with a Focus on Malignant Brain Tumours",
-   "url": "https://euraxess.ec.europa.eu/jobs/478781",
-   "city": "Lund Contact",
-   "location": "",
-   "department": "",
-   "posted": "2026-11-08",
-   "deadline": "2026-11-27",
-   "summary": "Description of the Workplace",
-   "title_guessed": false,
-   "found_via": "human-computer interaction",
-   "topic_boost": 3,
-   "page_score": 0,
-   "page_topics": [],
-   "page_tools": [],
-   "page_penalties": [
-    "基因體學",
-    "藥學腫瘤"
-   ],
-   "page_fit": {
-    "methods": [
-     "程式與統計"
-    ],
-    "mismatch": [
-     "需要實驗室生醫"
-    ]
-   },
-   "page_funding": {},
-   "page_languages": [],
-   "page_supervisor": "",
-   "page_kind": "",
-   "postdoc_suspect": false,
-   "score_version": 17,
-   "query_ok": false,
-   "enrich_attempts": 1,
-   "first_seen": "2026-11-08",
-   "last_seen": "2026-11-08",
-   "status": "closed",
-   "penalties": [
-    "基因體學",
-    "藥學腫瘤"
-   ],
-   "topic_score": 0,
-   "topics": [
-    "HCI 關鍵字搜尋（弱）"
-   ],
-   "fields": [
-    "神經科學"
-   ],
-   "tools": [],
-   "funding": {},
-   "languages": [],
-   "supervisor": "",
-   "expired": false,
-   "fit_score": 0,
-   "fit_why": [],
-   "fit_gap": [
-    "需要實驗室生醫"
-   ],
-   "fit_block": [],
-   "fit_band": "弱相關",
-   "country_zh": "跨國／歐洲",
-   "kind": "job",
-   "rank_band": "51-100",
-   "rank_order": 2,
-   "also_at": [
-    {
-     "source": "Lunds universitet",
-     "url": "https://lu.varbi.com/en/what:job/jobID:981772/"
-    }
-   ]
-  },
-  {
    "id": "abf4448fbd3c7edf",
    "source": "academictransfer_hci",
    "source_name": "AcademicTransfer（HCI 關鍵字搜尋）",
@@ -50157,74 +51533,6 @@
    "kind": "job",
    "rank_band": "101-200",
    "rank_order": 3
-  },
-  {
-   "id": "bfaa8c9352cadb9b",
-   "source": "jobsacuk",
-   "source_name": "jobs.ac.uk（英國）",
-   "university": "Swansea University",
-   "country": "United Kingdom",
-   "title": "PhD Studentship: Linguistics and Bilingualism: Fully funded PhD Scholarship in the ESRC Welsh Graduate School for the Social Sciences (WGSSS) Linguistics and Bi",
-   "url": "https://www.jobs.ac.uk/job/DTO516/phd-studentship-linguistics-and-bilingualism-fully-funded-phd-scholarship-in-the-esrc-welsh-graduate-school-for-the-social-sciences-wgsss-linguistics-and-bilingualism",
-   "city": "Swansea",
-   "location": "Swansea, United Kingdom",
-   "department": "",
-   "posted": "2026-11-06",
-   "deadline": "2026-12-06",
-   "summary": "Prospective students are invited to propose a doctoral research project in the language-related areas of expertise of staff in Applied Linguistics and Welsh. Staff expertise can be found: https://www.swansea.ac.uk/staff/humanities-and-socialsciences/culture-communication-staff/english-language-tesol-applied-linguistics-staff/ https://www.swansea.ac.uk/staff/humanities-and-socialsciences/culture-co",
-   "title_guessed": false,
-   "found_via": "",
-   "topic_boost": 0,
-   "enrich_attempts": 1,
-   "page_score": 2,
-   "page_topics": [
-    "無障礙"
-   ],
-   "score_version": 17,
-   "page_tools": [
-    "問卷平台"
-   ],
-   "country_zh": "英國",
-   "page_funding": {
-    "fee": "funded"
-   },
-   "page_kind": "studentship",
-   "page_fit": {
-    "mismatch": [
-     "需要眼動實驗"
-    ]
-   },
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-11-08",
-   "status": "closed",
-   "penalties": [],
-   "topic_score": 2,
-   "topics": [
-    "無障礙"
-   ],
-   "fields": [
-    "語言",
-    "社會心理"
-   ],
-   "tools": [
-    "問卷平台"
-   ],
-   "funding": {
-    "fee": "funded"
-   },
-   "languages": [],
-   "supervisor": "",
-   "expired": false,
-   "fit_score": 0,
-   "fit_why": [],
-   "fit_gap": [
-    "需要眼動實驗"
-   ],
-   "fit_block": [],
-   "fit_band": "弱相關",
-   "kind": "studentship",
-   "rank_band": "201-500",
-   "rank_order": 4
   },
   {
    "id": "6c2f8ecf8f98132c",
@@ -50376,135 +51684,6 @@
    "rank_order": 4
   },
   {
-   "id": "a809366edc00c05f",
-   "source": "jobsacuk",
-   "source_name": "jobs.ac.uk（英國）",
-   "university": "Imperial College London",
-   "country": "United Kingdom",
-   "title": "PhD Studentship in Aeronautics: Programmable matter from entangled architected materials (AE0088)",
-   "url": "https://www.jobs.ac.uk/job/DTN977/phd-studentship-in-aeronautics-programmable-matter-from-entangled-architected-materials-ae0088",
-   "city": "London",
-   "location": "London, United Kingdom",
-   "department": "",
-   "posted": "2026-11-06",
-   "deadline": "2027-01-04",
-   "summary": "Start Date: Between 1 August 2027 and 1 July 2028 Application deadline: 23.59, 4 January 2027 (UK time) Robots, software and digital memory can be reprogrammed after they are built. Materials, by contrast, have mechanical behaviour that is fixed at manufacture. This PhD will investigate whether that behaviour can be reprogrammed after fabrication. You will study architected entangled materials: ne",
-   "title_guessed": false,
-   "found_via": "",
-   "topic_boost": 0,
-   "enrich_attempts": 1,
-   "page_score": 2,
-   "page_topics": [
-    "穿戴式"
-   ],
-   "score_version": 17,
-   "page_tools": [
-    "3D 列印"
-   ],
-   "country_zh": "英國",
-   "page_funding": {
-    "pay": "stipend of £23,805"
-   },
-   "page_supervisor": "Dr Tian Chen Duration",
-   "page_kind": "studentship",
-   "page_fit": {
-    "mismatch": [
-     "需要工程模擬"
-    ]
-   },
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-11-08",
-   "status": "closed",
-   "penalties": [],
-   "topic_score": 2,
-   "topics": [
-    "穿戴式"
-   ],
-   "fields": [
-    "機器人",
-    "材料化學",
-    "建築城市"
-   ],
-   "tools": [
-    "3D 列印"
-   ],
-   "funding": {
-    "pay": "stipend of £23,805"
-   },
-   "languages": [],
-   "supervisor": "Dr Tian Chen Duration",
-   "expired": false,
-   "fit_score": 0,
-   "fit_why": [],
-   "fit_gap": [
-    "需要工程模擬"
-   ],
-   "fit_block": [],
-   "fit_band": "弱相關",
-   "kind": "studentship",
-   "rank_band": "",
-   "rank_order": 99
-  },
-  {
-   "id": "ddf01ff732706e32",
-   "source": "jobsacuk",
-   "source_name": "jobs.ac.uk（英國）",
-   "university": "The University of Manchester",
-   "country": "United Kingdom",
-   "title": "PhD Studentship (MRC NW-DMS) - Antibiotic Use in Hidradenitis Suppurativa",
-   "url": "https://www.jobs.ac.uk/job/DTO445/phd-studentship-mrc-nw-dms-antibiotic-use-in-hidradenitis-suppurativa",
-   "city": "Manchester",
-   "location": "Manchester, United Kingdom",
-   "department": "",
-   "posted": "2026-11-06",
-   "deadline": "2026-11-27",
-   "summary": "Hidradenitis suppurativa, one of dermatology’s most painful conditions, affects around one in 130 UK residents, causing recurrent boils, abscesses and scarring in the armpits, groin and under the breasts. Oral antibiotics are a mainstay of treatment, often taken for months or years, but their impact on future antibiotic effectiveness is unknown. This PhD will answer that question using electronic ",
-   "title_guessed": false,
-   "found_via": "",
-   "topic_boost": 0,
-   "enrich_attempts": 1,
-   "score_version": 17,
-   "page_tools": [
-    "Python",
-    "SPSS/Stata"
-   ],
-   "country_zh": "英國",
-   "page_penalties": [
-    "材料合成"
-   ],
-   "page_kind": "studentship",
-   "page_fit": {
-    "methods": [
-     "程式與統計"
-    ]
-   },
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-11-08",
-   "status": "closed",
-   "penalties": [
-    "材料合成"
-   ],
-   "topic_score": 0,
-   "topics": [],
-   "fields": [],
-   "tools": [
-    "Python",
-    "SPSS/Stata"
-   ],
-   "funding": {},
-   "languages": [],
-   "supervisor": "",
-   "expired": false,
-   "fit_score": 0,
-   "fit_why": [],
-   "fit_gap": [],
-   "fit_block": [],
-   "fit_band": "弱相關",
-   "kind": "studentship",
-   "rank_band": "51-100",
-   "rank_order": 2
-  },
-  {
    "id": "2dc4bd526b488e80",
    "source": "academictransfer_hci",
    "source_name": "AcademicTransfer（HCI 關鍵字搜尋）",
@@ -50577,60 +51756,6 @@
    "kind": "job",
    "rank_band": "11-50",
    "rank_order": 1
-  },
-  {
-   "id": "ae9cd0a3de8d21eb",
-   "source": "jobsacuk",
-   "source_name": "jobs.ac.uk（英國）",
-   "university": "Lund University",
-   "country": "Sweden",
-   "title": "2 PhD Positions in Business Administration, Entrepreneurship",
-   "url": "https://www.jobs.ac.uk/job/DTO389/2-phd-positions-in-business-administration-entrepreneurship",
-   "city": "Lund",
-   "location": "Lund, Sweden",
-   "department": "",
-   "posted": "2026-11-06",
-   "deadline": "2026-12-01",
-   "summary": "Lund University was founded in 1666 and is repeatedly ranked among the world's top 100 universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University School of Economics and Management is one of eight faculties within Lund University. Mo",
-   "title_guessed": false,
-   "found_via": "",
-   "topic_boost": 0,
-   "enrich_attempts": 1,
-   "score_version": 17,
-   "page_tools": [
-    "混合方法"
-   ],
-   "country_zh": "瑞典",
-   "page_fit": {
-    "methods": [
-     "訪談",
-     "混合方法"
-    ]
-   },
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-11-08",
-   "status": "closed",
-   "penalties": [],
-   "topic_score": 0,
-   "topics": [],
-   "fields": [
-    "經濟商管"
-   ],
-   "tools": [
-    "混合方法"
-   ],
-   "funding": {},
-   "languages": [],
-   "supervisor": "",
-   "expired": false,
-   "fit_score": 1,
-   "fit_why": [],
-   "fit_gap": [],
-   "fit_block": [],
-   "fit_band": "弱相關",
-   "kind": "job",
-   "rank_band": "51-100",
-   "rank_order": 2
   },
   {
    "id": "b5c8c5c81184bbc7",
@@ -51227,7 +52352,7 @@
     ]
    },
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學"
@@ -52191,7 +53316,7 @@
     ]
    },
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基礎物理"
@@ -52312,7 +53437,7 @@
     ]
    },
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -53394,7 +54519,7 @@
    ],
    "page_kind": "studentship",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -53747,81 +54872,6 @@
    "rank_order": 6
   },
   {
-   "id": "4117ed1d9afdace7",
-   "source": "jobsacuk_hci",
-   "source_name": "jobs.ac.uk（HCI 關鍵字搜尋）",
-   "university": "University of Exeter",
-   "country": "United Kingdom",
-   "title": "PhD Studentship: SCALE-Decode: Unlocking Growth Workflows in UK SMEs",
-   "url": "https://www.jobs.ac.uk/job/DTL050/phd-studentship-scale-decode-unlocking-growth-workflows-in-uk-smes",
-   "city": "Exeter",
-   "location": "Exeter, United Kingdom",
-   "department": "",
-   "posted": "2026-11-02",
-   "deadline": "2026-12-08",
-   "summary": "Small and medium-sized enterprises (SMEs) underpin UK employment and innovation, yet many struggle to turn early success into sustainable growth. Rising demand can expose informal routines, disconnected systems, founder dependence and employee overload. Managers may see delayed delivery or lost sales without understanding how constraints travel across the firm. Research and policy treat issues sep",
-   "title_guessed": false,
-   "found_via": "digital wellbeing",
-   "topic_boost": 3,
-   "enrich_attempts": 3,
-   "score_version": 17,
-   "page_tools": [
-    "工作坊",
-    "田野／民族誌",
-    "原型製作"
-   ],
-   "country_zh": "英國",
-   "page_penalties": [
-    "基因體學"
-   ],
-   "page_funding": {
-    "pay": "stipend of £21,805"
-   },
-   "page_kind": "studentship",
-   "page_fit": {
-    "methods": [
-     "訪談",
-     "問卷",
-     "田野研究",
-     "質性分析",
-     "原型與工作坊"
-    ]
-   },
-   "first_seen": "2026-11-02",
-   "last_seen": "2026-11-08",
-   "status": "closed",
-   "penalties": [
-    "基因體學"
-   ],
-   "topic_score": 0,
-   "topics": [
-    "HCI 關鍵字搜尋（弱）"
-   ],
-   "fields": [
-    "氣候環境",
-    "法律政策"
-   ],
-   "tools": [
-    "工作坊",
-    "田野／民族誌",
-    "原型製作"
-   ],
-   "funding": {
-    "pay": "stipend of £21,805"
-   },
-   "languages": [],
-   "supervisor": "",
-   "expired": false,
-   "fit_score": 0,
-   "fit_why": [],
-   "fit_gap": [],
-   "fit_block": [],
-   "fit_band": "弱相關",
-   "kind": "studentship",
-   "rank_band": "101-200",
-   "rank_order": 3
-  },
-  {
    "id": "02b19320bc72d294",
    "source": "jobsacuk_hci",
    "source_name": "jobs.ac.uk（HCI 關鍵字搜尋）",
@@ -53858,7 +54908,7 @@
     ]
    },
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "材料合成"
@@ -54527,7 +55577,7 @@
    ],
    "page_kind": "studentship",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [
     "基因體學",
@@ -55084,7 +56134,7 @@
     ]
    },
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 3,
@@ -55301,120 +56351,6 @@
    "fit_gap": [
     "需要 ML 模型開發"
    ],
-   "fit_block": [],
-   "fit_band": "弱相關",
-   "kind": "job",
-   "rank_band": "11-50",
-   "rank_order": 1
-  },
-  {
-   "id": "79d42e01564c5e0f",
-   "source": "tudelft",
-   "source_name": "TU Delft（官方職缺網）",
-   "university": "",
-   "country": "NL",
-   "title": "PhD Position(s) Diffractive Electron Imaging of Surfaces",
-   "url": "https://careers.tudelft.nl/job/Delft-PhD-Position%28s%29-Diffractive-Electron-Imaging-of-Surfaces-2628-CD/1374410357/",
-   "city": "Delft",
-   "location": "",
-   "department": "",
-   "posted": "",
-   "deadline": "",
-   "summary": "Delft PhD Position(s) Diffractive Electron Imaging of Surfaces, 2628 CD",
-   "title_guessed": false,
-   "found_via": "PhD",
-   "topic_boost": 0,
-   "enrich_attempts": 9,
-   "query_ok": true,
-   "score_version": 17,
-   "country_zh": "荷蘭",
-   "page_penalties": [
-    "材料合成"
-   ],
-   "first_seen": "2026-10-28",
-   "last_seen": "2026-11-08",
-   "status": "closed",
-   "penalties": [
-    "材料合成"
-   ],
-   "topic_score": 0,
-   "topics": [],
-   "fields": [
-    "影像視覺"
-   ],
-   "tools": [],
-   "funding": {},
-   "languages": [],
-   "supervisor": "",
-   "expired": false,
-   "fit_score": 0,
-   "fit_why": [],
-   "fit_gap": [],
-   "fit_block": [],
-   "fit_band": "弱相關",
-   "kind": "job",
-   "rank_band": "11-50",
-   "rank_order": 1
-  },
-  {
-   "id": "4dee6c3820f844dd",
-   "source": "tudelft",
-   "source_name": "TU Delft（官方職缺網）",
-   "university": "",
-   "country": "NL",
-   "title": "PhD Position on Operational Analysis and Assessment of New Aircraft Concepts",
-   "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-on-Operational-Analysis-and-Assessment-of-New-Aircraft-Concepts-2628-CD/1373442857/",
-   "city": "Delft",
-   "location": "",
-   "department": "",
-   "posted": "",
-   "deadline": "",
-   "summary": "Delft PhD Position on Operational Analysis and Assessment of New Aircraft Concepts, 2628 CD",
-   "title_guessed": false,
-   "found_via": "PhD",
-   "topic_boost": 0,
-   "enrich_attempts": 9,
-   "query_ok": true,
-   "score_version": 17,
-   "page_tools": [
-    "Python",
-    "參與式研究"
-   ],
-   "country_zh": "荷蘭",
-   "page_penalties": [
-    "能源工程"
-   ],
-   "page_funding": {
-    "pay": "€3204"
-   },
-   "page_kind": "job",
-   "page_fit": {
-    "methods": [
-     "程式與統計"
-    ]
-   },
-   "first_seen": "2026-10-28",
-   "last_seen": "2026-11-08",
-   "status": "closed",
-   "penalties": [
-    "能源工程"
-   ],
-   "topic_score": 0,
-   "topics": [],
-   "fields": [],
-   "tools": [
-    "Python",
-    "參與式研究"
-   ],
-   "funding": {
-    "pay": "€3204"
-   },
-   "languages": [],
-   "supervisor": "",
-   "expired": false,
-   "fit_score": 0,
-   "fit_why": [],
-   "fit_gap": [],
    "fit_block": [],
    "fit_band": "弱相關",
    "kind": "job",
@@ -55677,68 +56613,6 @@
    "fit_why": [],
    "fit_gap": [
     "需要形式化方法"
-   ],
-   "fit_block": [],
-   "fit_band": "弱相關",
-   "kind": "job",
-   "rank_band": "11-50",
-   "rank_order": 1
-  },
-  {
-   "id": "e690a46b2aaf54f6",
-   "source": "tudelft",
-   "source_name": "TU Delft（官方職缺網）",
-   "university": "",
-   "country": "NL",
-   "title": "PhD Position Quantum Physics - Rare-earth Ion single Photon Emitter",
-   "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Quantum-Physics-Rare-earth-Ion-single-Photon-Emitter-2628-CD/1374450357/",
-   "city": "Delft",
-   "location": "",
-   "department": "",
-   "posted": "",
-   "deadline": "",
-   "summary": "Delft PhD Position Quantum Physics - Rare-earth Ion single Photon Emitter, 2628 CD",
-   "title_guessed": false,
-   "found_via": "PhD",
-   "topic_boost": 0,
-   "enrich_attempts": 9,
-   "query_ok": true,
-   "score_version": 17,
-   "country_zh": "荷蘭",
-   "page_penalties": [
-    "量子元件"
-   ],
-   "page_funding": {
-    "pay": "€3204"
-   },
-   "page_kind": "job",
-   "page_fit": {
-    "mismatch": [
-     "需要工程模擬"
-    ]
-   },
-   "first_seen": "2026-10-28",
-   "last_seen": "2026-11-08",
-   "status": "closed",
-   "penalties": [
-    "量子元件"
-   ],
-   "topic_score": 0,
-   "topics": [],
-   "fields": [
-    "量子"
-   ],
-   "tools": [],
-   "funding": {
-    "pay": "€3204"
-   },
-   "languages": [],
-   "supervisor": "",
-   "expired": false,
-   "fit_score": 0,
-   "fit_why": [],
-   "fit_gap": [
-    "需要工程模擬"
    ],
    "fit_block": [],
    "fit_band": "弱相關",
@@ -56719,8 +57593,8 @@
    },
    "page_kind": "job",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-22",
-   "status": "closed",
+   "last_seen": "2026-12-24",
+   "status": "open",
    "penalties": [],
    "topic_score": 1,
    "topics": [
@@ -57441,7 +58315,7 @@
    ],
    "country_zh": "瑞典",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -57492,7 +58366,7 @@
    ],
    "country_zh": "瑞典",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -57542,7 +58416,7 @@
    ],
    "country_zh": "瑞典",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -57667,7 +58541,7 @@
    ],
    "country_zh": "瑞典",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
    "penalties": [],
    "topic_score": 0,
@@ -58274,55 +59148,6 @@
    "rank_order": 5
   },
   {
-   "id": "ffa993242c01d995",
-   "source": "lu",
-   "source_name": "Lunds universitet",
-   "university": "",
-   "country": "SE",
-   "title": "Doctoral student in Technology and Society on regulatory learning and supervisory competence",
-   "url": "https://lu.varbi.com/en/what:job/jobID:962298/",
-   "city": "Lund",
-   "location": "",
-   "department": "",
-   "posted": "",
-   "deadline": "2026-11-08",
-   "summary": "Description of the workplace This doctoral position is part of REGULAIRE, which is a MSCA doctoral pan-European network that studies how regulation can learn and adapt in situations where technologies",
-   "title_guessed": false,
-   "found_via": "",
-   "topic_boost": 0,
-   "enrich_attempts": 11,
-   "score_version": 17,
-   "country_zh": "瑞典",
-   "page_kind": "job",
-   "page_fit": {
-    "methods": [
-     "訪談"
-    ]
-   },
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-11-08",
-   "status": "closed",
-   "penalties": [],
-   "topic_score": 0,
-   "topics": [],
-   "fields": [
-    "法律政策"
-   ],
-   "tools": [],
-   "funding": {},
-   "languages": [],
-   "supervisor": "",
-   "expired": false,
-   "fit_score": 1,
-   "fit_why": [],
-   "fit_gap": [],
-   "fit_block": [],
-   "fit_band": "弱相關",
-   "kind": "job",
-   "rank_band": "51-100",
-   "rank_order": 2
-  },
-  {
    "id": "b9ed83854f6c8774",
    "source": "uu",
    "source_name": "Uppsala universitet",
@@ -58782,76 +59607,6 @@
    "kind": "job",
    "rank_band": "101-200",
    "rank_order": 3
-  },
-  {
-   "id": "6c3cb2d0175900c4",
-   "source": "academictransfer_hci",
-   "source_name": "AcademicTransfer（HCI 關鍵字搜尋）",
-   "university": "Delft University of Technology (TU Delft)",
-   "country": "NL",
-   "title": "PhD Position on Operational Analysis and Assessment of New Aircraft Concepts",
-   "url": "https://www.academictransfer.com/en/jobs/364315/phd-position-on-operational-analysis-and-assessment-of-new-aircraft-concepts/",
-   "city": "Delft",
-   "location": "Delft, NL",
-   "department": "",
-   "posted": "2026-09-29",
-   "deadline": "2026-11-08",
-   "summary": "New aircraft concepts and propulsion technologies are being developed to reduce aviation emissions. But how do these new aircraft change the world of air traffic management? Job description Research and industry are increasingly investing in new aircraft concepts (e.g., powered by batteries, hydrogen, and other alternative energy sources) that promise to significantly reduce aviation's climate imp",
-   "title_guessed": false,
-   "found_via": "usability",
-   "topic_boost": 3,
-   "enrich_attempts": 13,
-   "score_version": 17,
-   "page_tools": [
-    "Python",
-    "參與式研究"
-   ],
-   "country_zh": "荷蘭",
-   "page_penalties": [
-    "能源工程"
-   ],
-   "page_funding": {
-    "pay": "Salary indication €3204"
-   },
-   "page_kind": "job",
-   "page_fit": {
-    "methods": [
-     "程式與統計"
-    ]
-   },
-   "first_seen": "2026-09-30",
-   "last_seen": "2026-11-08",
-   "status": "closed",
-   "penalties": [
-    "能源工程"
-   ],
-   "topic_score": 0,
-   "topics": [
-    "HCI 關鍵字搜尋（弱）"
-   ],
-   "fields": [
-    "能源",
-    "氣候環境",
-    "交通移動"
-   ],
-   "tools": [
-    "Python",
-    "參與式研究"
-   ],
-   "funding": {
-    "pay": "Salary indication €3204"
-   },
-   "languages": [],
-   "supervisor": "",
-   "expired": false,
-   "fit_score": 0,
-   "fit_why": [],
-   "fit_gap": [],
-   "fit_block": [],
-   "fit_band": "弱相關",
-   "kind": "job",
-   "rank_band": "11-50",
-   "rank_order": 1
   },
   {
    "id": "8545fa2d65a0d165",
